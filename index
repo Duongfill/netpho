@@ -1,0 +1,2404 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NÉT PHỐ // Local Brand Thời Trang Trẻ & Góc Lên Đồ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Google Fonts chuẩn tiếng Việt cho Gen Z & Millennials: Be Vietnam Pro + Plus Jakarta Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', '"Be Vietnam Pro"', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#F8F9FA',
+            surface: '#FFFFFF',
+            ink: '#111827',
+            subtext: '#4B5563',
+            cobalt: '#2563EB',
+            cobaltDark: '#1D4ED8',
+            acid: '#CCFF00',
+            coral: '#FF5722',
+            borderLight: '#E5E7EB',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F8F9FA;
+      color: #111827;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Đảm bảo khoảng thoáng dấu tiếng Việt ở tiêu đề lớn và chữ in hoa */
+    h1, h2, h3, .vn-heading {
+      line-height: 1.3;
+    }
+
+    /* Thanh cuộn gọn gàng */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #F8F9FA; }
+    ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #2563EB; }
+
+    /* Các bối cảnh cho Bảng Lên Đồ Thử */
+    .bg-vibe-cafe {
+      background: linear-gradient(180deg, #FEF3C7 0%, #FDE68A 48%, #E5E7EB 48.5%, #D1D5DB 100%);
+    }
+    .bg-vibe-street {
+      background: linear-gradient(180deg, #DBEAFE 0%, #EFF6FF 52%, #E2E8F0 52.5%, #CBD5E1 100%);
+    }
+    .bg-vibe-studio {
+      background: radial-gradient(circle at 50% 35%, #FFFFFF 0%, #F1F5F9 70%, #E2E8F0 100%);
+    }
+
+    /* Thanh trượt chọn chiều cao & cân nặng */
+    input[type=range] {
+      -webkit-appearance: none;
+      background: transparent;
+    }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      background: #2563EB;
+      border: 3px solid #FFFFFF;
+      cursor: pointer;
+      margin-top: -8px;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.45);
+    }
+    input[type=range]::-webkit-slider-runnable-track {
+      width: 100%;
+      height: 5px;
+      cursor: pointer;
+      background: #E2E8F0;
+      border-radius: 999px;
+    }
+
+    /* Hiệu ứng quét nhẹ khi thử đồ ảo */
+    @keyframes scanLine {
+      0% { top: 0%; opacity: 0.9; }
+      50% { top: 92%; opacity: 0.9; }
+      100% { top: 0%; opacity: 0.9; }
+    }
+    .tryon-scanner {
+      animation: scanLine 2.2s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-acid selection:text-ink">
+
+  <!-- THANH THÔNG BÁO KHUYẾN MÃI ĐẦU TRANG -->
+  <div class="bg-ink text-white text-xs font-medium py-2.5 px-4 text-center">
+    <span class="inline-block bg-acid text-ink font-extrabold px-2 py-0.5 rounded-md mr-1.5 text-[11px]">MỚI</span>
+    Freeship đơn từ 499K • Mua cả set Mix & Match giảm ngay <span class="text-acid font-bold">15%</span> • Đổi size tận nhà trong 7 ngày
+  </div>
+
+  <!-- HEADER ĐIỀU HƯỚNG CHÍNH -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-borderLight">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      
+      <!-- Logo Local Brand -->
+      <button onclick="switchView('home')" class="flex items-center gap-2.5 text-left group">
+        <div class="w-10 h-10 rounded-2xl bg-cobalt text-white flex items-center justify-center font-display font-extrabold text-lg tracking-tight group-hover:bg-ink transition-colors shadow-sm">
+          NP
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <span class="font-extrabold text-lg sm:text-xl tracking-tight text-ink">NÉT PHỐ</span>
+            <span class="text-[10px] font-bold bg-acid text-ink px-1.5 py-0.5 rounded-md">VN</span>
+          </div>
+          <span class="text-[11px] text-subtext block">Local Brand & Styling Studio</span>
+        </div>
+      </button>
+
+      <!-- Chuyển đổi 2 trang chính (Desktop) -->
+      <nav class="hidden md:flex items-center bg-canvas p-1.5 rounded-2xl border border-borderLight">
+        <button id="nav-btn-home" onclick="switchView('home')" class="px-5 py-2.5 rounded-xl text-xs font-bold transition-all bg-ink text-white shadow-sm">
+          1. Trang chủ & Tủ đồ Mix-Match
+        </button>
+        <button id="nav-btn-pdp" onclick="switchView('pdp')" class="px-5 py-2.5 rounded-xl text-xs font-bold transition-all text-subtext hover:text-ink">
+          2. Chi tiết sản phẩm & Thử đồ ảo
+        </button>
+      </nav>
+
+      <!-- Nút Giỏ Hàng -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="toggleCart(true)" class="relative flex items-center gap-2 bg-canvas hover:bg-cobalt hover:text-white border border-borderLight px-4 py-2.5 rounded-2xl text-xs font-bold text-ink transition-all group">
+          <svg class="w-4 h-4 text-cobalt group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+          </svg>
+          <span>Giỏ hàng</span>
+          <span id="cart-badge" class="bg-coral text-white font-extrabold px-2 py-0.5 rounded-full text-[11px]">2</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Chuyển đổi 2 trang chính (Mobile) -->
+    <div class="md:hidden flex border-t border-borderLight bg-canvas px-3 py-2 gap-2">
+      <button id="mob-nav-home" onclick="switchView('home')" class="flex-1 py-2.5 rounded-xl text-xs font-bold bg-ink text-white text-center">
+        1. Trang chủ & Mix-Match
+      </button>
+      <button id="mob-nav-pdp" onclick="switchView('pdp')" class="flex-1 py-2.5 rounded-xl text-xs font-bold text-subtext text-center">
+        2. Chi tiết & Thử đồ ảo
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- TRANG 01: TRANG CHỦ & TỦ ĐỒ MIX-MATCH                                 -->
+  <!-- ===================================================================== -->
+  <main id="view-home" class="block">
+    
+    <!-- HERO SECTION TRẺ TRUNG -->
+    <section class="bg-white border-b border-borderLight">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 lg:py-16 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        
+        <!-- Cột nội dung trái -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-acid text-ink font-extrabold text-xs">BST THU ĐÔNG & TẾT '26</span>
+            <span class="px-3 py-1 rounded-full bg-blue-50 text-cobalt font-bold text-xs border border-blue-100">9 MẪU HOT TREND TIKTOK</span>
+          </div>
+
+          <h1 class="font-extrabold text-3xl sm:text-5xl lg:text-[50px] tracking-tight text-ink vn-heading">
+            LÊN ĐỒ THU ĐÔNG —<br>
+            <span class="text-cobalt">CHUẨN GU HÀN & PHỐ</span>
+          </h1>
+
+          <p class="text-subtext text-base sm:text-lg max-w-xl leading-relaxed">
+            Cập nhật trọn bộ 9 thiết kế mới nhất: Áo khoác dạ tay kẻ caro, áo da lộn thắt eo, áo trễ vai viền lông đến set nỉ Rich Club. Phối thử trực tiếp lên người mẫu ngay bên dưới trước khi chốt đơn!
+          </p>
+
+          <!-- Nút lọc nhanh theo Vibe -->
+          <div class="space-y-2 pt-1">
+            <span class="text-xs font-semibold text-subtext block">Chọn gu của bạn hôm nay:</span>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="applyPresetAndScroll('winter-date')" class="px-4 py-2 rounded-full bg-canvas hover:bg-cobalt hover:text-white border border-borderLight text-xs font-bold text-ink transition-all">
+                🧥 Dạ cổ cao & Short lông xù
+              </button>
+              <button onclick="applyPresetAndScroll('party')" class="px-4 py-2 rounded-full bg-canvas hover:bg-cobalt hover:text-white border border-borderLight text-xs font-bold text-ink transition-all">
+                ✨ Trễ vai viền lông sang chảnh
+              </button>
+              <button onclick="applyPresetAndScroll('street')" class="px-4 py-2 rounded-full bg-canvas hover:bg-cobalt hover:text-white border border-borderLight text-xs font-bold text-ink transition-all">
+                🖤 Set Nỉ Rich Club cá tính
+              </button>
+              <button onclick="applyPresetAndScroll('campus')" class="px-4 py-2 rounded-full bg-canvas hover:bg-cobalt hover:text-white border border-borderLight text-xs font-bold text-ink transition-all">
+                🤎 Áo khoác Kaki Croptop
+              </button>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#outfit-studio" class="px-6 py-3.5 rounded-2xl bg-cobalt hover:bg-cobaltDark text-white font-bold text-sm transition-all shadow-md shadow-cobalt/20 flex items-center gap-2">
+              <span>Phối thử lên người ngay</span>
+              <span>↓</span>
+            </a>
+            <a href="#trending-drops" class="px-6 py-3.5 rounded-2xl bg-canvas hover:bg-gray-200/70 border border-borderLight text-ink font-bold text-sm transition-all">
+              Xem 9 mẫu mới về →
+            </a>
+          </div>
+        </div>
+
+        <!-- Cột hình ảnh Lookbook phải -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-3xl overflow-hidden bg-canvas border border-borderLight p-3 shadow-lg">
+            <div class="relative aspect-[4/3] rounded-2xl overflow-hidden bg-gradient-to-br from-amber-50 via-stone-100 to-blue-50 flex items-center justify-center p-4">
+              <!-- Minh họa Lookbook Bộ Sưu Tập Thu Đông -->
+              <div id="hero-lookbook-showcase" class="w-full h-full flex items-center justify-center"></div>
+
+              <!-- Sticker nổi bật trên ảnh -->
+              <div class="absolute top-4 right-4 bg-acid text-ink font-extrabold text-xs px-3.5 py-1.5 rounded-full shadow-md rotate-3">
+                GIẢM 15% KHI MUA CẢ SET
+              </div>
+
+              <!-- Thẻ tag sản phẩm trên ảnh -->
+              <div class="absolute bottom-4 left-4 right-4 sm:right-auto bg-white/95 backdrop-blur-md p-4 rounded-2xl border border-borderLight shadow-lg max-w-xs">
+                <div class="flex items-center gap-1.5 mb-1">
+                  <span class="w-2 h-2 rounded-full bg-coral"></span>
+                  <span class="text-[11px] font-bold text-coral uppercase">Best Seller • Đã bán 5.360</span>
+                </div>
+                <div class="font-extrabold text-base text-ink leading-snug">Áo Khoác Dạ Cúc Bấm Cổ Cao Phối Tay Kẻ Caro</div>
+                <div class="flex items-center justify-between mt-2.5 pt-2 border-t border-borderLight">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-display font-extrabold text-sm text-cobalt">208.000₫</span>
+                    <span class="text-[11px] text-subtext line-through">300.000₫</span>
+                  </div>
+                  <button onclick="switchView('pdp', 'coat-caro')" class="text-xs font-bold text-ink hover:text-cobalt underline">
+                    Mặc thử ngay →
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- GÓC LÊN ĐỒ THỬ (INTERACTIVE OUTFIT BUILDER)                         -->
+    <!-- =================================================================== -->
+    <section id="outfit-studio" class="py-14 sm:py-20 border-b border-borderLight">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        
+        <!-- Header Khu vực Mix & Match -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-4">
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-cobalt font-bold text-xs mb-2">
+              <span>✨ TỦ ĐỒ TƯƠNG TÁC</span>
+            </div>
+            <h2 class="font-extrabold text-2xl sm:text-4xl text-ink vn-heading">Góc Lên Đồ Thử</h2>
+            <p class="text-subtext text-sm mt-1">Bấm chọn từng món bên trái để mặc trực tiếp lên nhân vật ở giữa — phối từ 2 món tự động giảm 15%!</p>
+          </div>
+
+          <!-- Nút hành động nhanh -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button onclick="shuffleOutfit()" class="px-4 py-2.5 rounded-2xl bg-ink hover:bg-cobalt text-white font-bold text-xs transition-all flex items-center gap-1.5 shadow-sm">
+              <span>🎲 Phối ngẫu nhiên</span>
+            </button>
+            <button onclick="shareOutfitSnapshot()" class="px-4 py-2.5 rounded-2xl bg-white hover:bg-acid border border-borderLight text-ink font-bold text-xs transition-all flex items-center gap-1.5">
+              <span>📸 Chụp ảnh khoe bạn</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- BỐ CỤC 3 CỘT: TỦ ĐỒ (4) | NHÂN VẬT MẶC THỬ (5) | HÓA ĐƠN COMBO (3) -->
+        <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+          
+          <!-- CỘT TRÁI: TỦ ĐỒ PHÂN LOẠI (4 cols) -->
+          <div class="lg:col-span-4 bg-white border border-borderLight rounded-3xl p-5 flex flex-col justify-between shadow-xs">
+            <div>
+              <!-- Tabs danh mục -->
+              <div class="grid grid-cols-3 gap-1.5 bg-canvas p-1.5 rounded-2xl mb-4 border border-borderLight">
+                <button onclick="filterStudioTab('tops')" id="tab-tops" class="studio-tab py-2 rounded-xl text-xs font-bold bg-ink text-white shadow-xs transition-all">
+                  Áo khoác & Kiểu (6)
+                </button>
+                <button onclick="filterStudioTab('bottoms')" id="tab-bottoms" class="studio-tab py-2 rounded-xl text-xs font-bold text-subtext hover:text-ink transition-all">
+                  Quần & Đầm (3)
+                </button>
+                <button onclick="filterStudioTab('accessories')" id="tab-accessories" class="studio-tab py-2 rounded-xl text-xs font-bold text-subtext hover:text-ink transition-all">
+                  Phụ kiện (2)
+                </button>
+              </div>
+
+              <!-- Danh sách món đồ trong tủ -->
+              <div id="studio-wardrobe-list" class="space-y-2.5 max-h-[450px] overflow-y-auto pr-1">
+                <!-- Render bằng JS -->
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-borderLight flex items-center justify-between text-xs">
+              <span class="text-subtext">Chọn món để ướm lên người</span>
+              <button onclick="resetDefaultOutfit()" class="text-cobalt font-bold hover:underline">Mặc định</button>
+            </div>
+          </div>
+
+          <!-- CỘT GIỮA: KHUNG NHÂN VẬT MẶC ĐỒ TRỰC TIẾP (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col">
+            <div id="avatar-stage-bg" class="relative flex-1 min-h-[520px] rounded-3xl bg-vibe-cafe border border-borderLight overflow-hidden flex flex-col justify-between p-5 shadow-inner transition-all duration-500">
+              
+              <!-- Thanh đổi bối cảnh (Background Vibe Switcher) -->
+              <div class="flex flex-wrap items-center justify-between gap-2 z-20">
+                <div class="flex items-center gap-1 bg-white/90 backdrop-blur-md p-1 rounded-2xl border border-borderLight shadow-xs">
+                  <button onclick="setStageVibe('cafe')" id="vibe-btn-cafe" class="vibe-btn px-3 py-1.5 rounded-xl text-[11px] font-bold bg-ink text-white transition-all">
+                    ☕ Quán Cà Phê SG
+                  </button>
+                  <button onclick="setStageVibe('street')" id="vibe-btn-street" class="vibe-btn px-3 py-1.5 rounded-xl text-[11px] font-bold text-subtext hover:text-ink transition-all">
+                    🚶 Phố Đi Bộ
+                  </button>
+                  <button onclick="setStageVibe('studio')" id="vibe-btn-studio" class="vibe-btn px-3 py-1.5 rounded-xl text-[11px] font-bold text-subtext hover:text-ink transition-all">
+                    💡 Studio Sáng
+                  </button>
+                </div>
+              </div>
+
+              <!-- NHÂN VẬT MINH HỌA LAYER TRANG PHỤC THỜI GIAN THỰC -->
+              <div class="relative flex-1 flex items-center justify-center my-2 select-none">
+                <svg id="outfit-mannequin-svg" viewBox="0 0 320 430" class="w-full max-w-[290px] h-auto drop-shadow-xl">
+                  <!-- Đổ bóng dưới chân -->
+                  <ellipse cx="160" cy="408" rx="68" ry="11" fill="rgba(17, 24, 39, 0.16)" />
+
+                  <!-- Cơ thể người mẫu trẻ trung (Cổ, Tay, Chân, Giày Sneaker) -->
+                  <!-- Chân -->
+                  <rect x="132" y="275" width="22" height="115" rx="10" fill="#F1C6A7" />
+                  <rect x="166" y="275" width="22" height="115" rx="10" fill="#F1C6A7" />
+                  <!-- Giày Sneaker trắng đế chunky -->
+                  <path d="M124 385 C124 377, 156 377, 156 387 L158 402 C158 406, 120 406, 120 400 Z" fill="#FFFFFF" stroke="#111827" stroke-width="2.5"/>
+                  <path d="M164 387 C164 377, 196 377, 196 385 L200 400 C200 406, 162 406, 162 402 Z" fill="#FFFFFF" stroke="#111827" stroke-width="2.5"/>
+                  <line x1="122" y1="398" x2="156" y2="398" stroke="#2563EB" stroke-width="3"/>
+                  <line x1="164" y1="398" x2="198" y2="398" stroke="#2563EB" stroke-width="3"/>
+
+                  <!-- Cánh tay -->
+                  <path d="M110 112 L84 205 C82 213, 94 217, 98 209 L122 135 Z" fill="#F1C6A7" />
+                  <path d="M210 112 L236 205 C238 213, 226 217, 222 209 L198 135 Z" fill="#F1C6A7" />
+
+                  <!-- Cổ & Đầu -->
+                  <rect x="148" y="80" width="24" height="26" rx="8" fill="#E8B896" />
+                  <circle cx="160" cy="58" r="27" fill="#F1C6A7" />
+                  <!-- Tóc Layer hiện đại -->
+                  <path d="M132 56 C130 28, 190 28, 188 56 C185 43, 172 39, 160 42 C148 39, 136 44, 132 56 Z" fill="#1F2937" />
+                  <!-- Biểu cảm tối giản thân thiện -->
+                  <circle cx="151" cy="58" r="2.2" fill="#111827" />
+                  <circle cx="169" cy="58" r="2.2" fill="#111827" />
+                  <path d="M155 68 Q160 72 165 68" stroke="#111827" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+                  <!-- LAYER 1: QUẦN / CHÂN VÁY (Dynamic) -->
+                  <g id="layer-bottom"></g>
+
+                  <!-- LAYER 2: ÁO (Dynamic) -->
+                  <g id="layer-top"></g>
+
+                  <!-- LAYER 3: PHỤ KIỆN MŨ / TÚI ĐEO CHÉO (Dynamic) -->
+                  <g id="layer-accessory"></g>
+                </svg>
+              </div>
+
+              <!-- Ghi chú phong cách ở đáy khung -->
+              <div class="z-20 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl border border-borderLight flex items-center justify-between gap-3 shadow-xs">
+                <div class="text-xs text-subtext leading-snug">
+                  <span class="font-extrabold text-ink block" id="vibe-caption-title">Vibe: Cà Phê Bệt & Studio Sài Gòn</span>
+                  <span id="vibe-caption-desc">Phối áo form rộng cùng quần ống suông tạo tỷ lệ chân dài, thoải mái cả ngày.</span>
+                </div>
+                <span class="shrink-0 bg-acid text-ink font-extrabold text-[11px] px-2.5 py-1 rounded-lg">
+                  10/10 ĐIỂM
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CỘT PHẢI: SET ĐỒ BẠN ĐANG PHỐI (3 cols) -->
+          <div class="lg:col-span-3 bg-white border border-borderLight rounded-3xl p-5 flex flex-col justify-between shadow-xs">
+            <div>
+              <div class="flex items-center justify-between pb-3.5 border-b border-borderLight">
+                <h3 class="font-extrabold text-base text-ink">Set Đồ Bạn Đang Phối</h3>
+                <span id="bundle-count-badge" class="text-xs font-extrabold bg-blue-50 text-cobalt px-2.5 py-1 rounded-full">3 món</span>
+              </div>
+
+              <!-- Danh sách các món đang mặc trên người mẫu -->
+              <div id="selected-outfit-list" class="my-4 space-y-2.5 max-h-[265px] overflow-y-auto pr-1">
+                <!-- Render bằng JS -->
+              </div>
+            </div>
+
+            <!-- Tổng kết ưu đãi Combo 15% -->
+            <div class="pt-4 border-t border-borderLight space-y-3.5">
+              <div id="discount-banner" class="p-3 rounded-2xl bg-acid/40 border border-lime-400 text-xs text-ink font-bold flex items-center gap-2">
+                <span>🔥</span>
+                <span>Mua cả set giảm ngay 15%!</span>
+              </div>
+
+              <div class="space-y-1.5 text-xs">
+                <div class="flex justify-between text-subtext">
+                  <span>Giá lẻ từng món:</span>
+                  <span id="outfit-subtotal" class="font-semibold">0₫</span>
+                </div>
+                <div class="flex justify-between text-coral font-bold">
+                  <span>Tiết kiệm Combo (-15%):</span>
+                  <span id="outfit-discount">-0₫</span>
+                </div>
+                <div class="flex justify-between text-base font-extrabold text-ink pt-2 border-t border-borderLight">
+                  <span>Tổng set đồ:</span>
+                  <span id="outfit-total" class="font-display text-cobalt">0₫</span>
+                </div>
+              </div>
+
+              <button onclick="addEntireOutfitToCart()" class="w-full py-3.5 px-4 rounded-2xl bg-cobalt hover:bg-cobaltDark text-white font-extrabold text-xs tracking-wide transition-all shadow-md shadow-cobalt/20">
+                Thêm cả set vào giỏ hàng
+              </button>
+              
+              <button onclick="inspectActiveTop()" class="w-full py-2.5 px-4 rounded-2xl bg-canvas hover:bg-gray-200/70 text-ink font-bold text-xs transition-all">
+                Xem chi tiết & Thử đồ ảo →
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- HÀNG MỚI VỀ TUẦN NÀY (TRENDING DROPS GRID - 9 SẢN PHẨM MỚI)         -->
+    <!-- =================================================================== -->
+    <section id="trending-drops" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-6 gap-4">
+        <div>
+          <span class="inline-block bg-coral text-white font-extrabold text-[11px] px-2.5 py-1 rounded-md mb-2">BST THU ĐÔNG / TẾT</span>
+          <h2 class="font-extrabold text-2xl sm:text-4xl text-ink vn-heading">Bộ Sưu Tập 9 Sản Phẩm Mới</h2>
+        </div>
+        <p class="text-subtext text-sm max-w-md">
+          Chọn màu trực tiếp trên thẻ hoặc bấm vào sản phẩm để <strong>Mặc thử lên dáng</strong> và <strong>Gợi ý size theo chiều cao/cân nặng</strong>.
+        </p>
+      </div>
+
+      <!-- Bộ lọc danh mục 9 sản phẩm -->
+      <div class="flex flex-wrap items-center gap-2 mb-8" id="store-category-filters">
+        <button onclick="filterStoreCategory('all')" data-cat="all" class="store-cat-btn px-4 py-2.5 rounded-2xl bg-ink text-white text-xs font-extrabold transition-all shadow-xs">
+          Tất cả (9)
+        </button>
+        <button onclick="filterStoreCategory('outerwear')" data-cat="outerwear" class="store-cat-btn px-4 py-2.5 rounded-2xl bg-white hover:bg-gray-100 border border-borderLight text-ink text-xs font-bold transition-all">
+          🧥 Áo khoác dạ & Kaki (5)
+        </button>
+        <button onclick="filterStoreCategory('top-dress')" data-cat="top-dress" class="store-cat-btn px-4 py-2.5 rounded-2xl bg-white hover:bg-gray-100 border border-borderLight text-ink text-xs font-bold transition-all">
+          👗 Áo kiểu & Đầm (2)
+        </button>
+        <button onclick="filterStoreCategory('set-shorts')" data-cat="set-shorts" class="store-cat-btn px-4 py-2.5 rounded-2xl bg-white hover:bg-gray-100 border border-borderLight text-ink text-xs font-bold transition-all">
+          🩳 Set đồ & Quần short (2)
+        </button>
+      </div>
+
+      <div id="trending-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Render bằng JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- TRANG 02: CHI TIẾT SẢN PHẨM & THỬ ĐỒ ẢO (PRODUCT DETAIL PAGE)         -->
+  <!-- ===================================================================== -->
+  <main id="view-pdp" class="hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+      
+      <!-- Breadcrumb điều hướng -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-borderLight">
+        <button onclick="switchView('home')" class="inline-flex items-center gap-2 text-xs font-bold text-ink hover:text-cobalt transition-colors bg-white px-4 py-2.5 rounded-2xl border border-borderLight shadow-xs">
+          <span>←</span>
+          <span>Quay lại Cửa hàng & Mix-Match</span>
+        </button>
+
+        <div class="text-xs text-subtext flex items-center gap-2">
+          <button onclick="switchView('home')" class="hover:text-ink font-medium">Trang chủ</button>
+          <span>/</span>
+          <span>BST Thu Đông</span>
+          <span>/</span>
+          <span id="pdp-breadcrumb-name" class="text-ink font-bold">Áo Khoác Dạ Cúc Bấm Cổ Cao Phối Tay Kẻ Caro Nữ</span>
+        </div>
+      </div>
+
+      <!-- BỐ CỤC CHÍNH 2 CỘT -->
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        
+        <!-- CỘT TRÁI: THƯ VIỆN ẢNH & THỬ ĐỒ LÊN DÁNG NGAY (7 cols) -->
+        <div class="lg:col-span-7 space-y-4">
+          
+          <!-- Khung hiển thị ảnh chính -->
+          <div class="relative rounded-3xl overflow-hidden bg-white border border-borderLight shadow-sm">
+            
+            <!-- NÚT BẬT/TẮT CHẾ ĐỘ THỬ ĐỒ ẢO NGAY TRÊN KHUNG ẢNH -->
+            <div class="absolute top-4 left-4 right-4 z-30 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <span id="pdp-fit-pill" class="px-3 py-1.5 rounded-full bg-ink text-white font-extrabold text-[11px] shadow">
+                  THU ĐÔNG 2 LỚP
+                </span>
+                <span id="pdp-sold-pill" class="px-3 py-1.5 rounded-full bg-acid text-ink font-extrabold text-[11px] shadow">
+                  ★ 4.7 • Đã bán 5.360
+                </span>
+              </div>
+
+              <button onclick="toggleVirtualTryOnMode()" id="btn-toggle-tryon" class="px-4 py-2 rounded-full bg-cobalt hover:bg-cobaltDark text-white font-extrabold text-xs shadow-lg flex items-center gap-2 transition-all">
+                <span>✨ Mặc thử lên dáng</span>
+              </button>
+            </div>
+
+            <!-- CHẾ ĐỘ 1: MINH HỌA SẢN PHẨM STUDIO SẮC NÉT -->
+            <div id="pdp-gallery-stage" class="relative aspect-[4/4] sm:aspect-[5/4] bg-gradient-to-b from-stone-50 via-white to-stone-100 overflow-hidden flex items-center justify-center p-8 pt-16">
+              <div id="pdp-svg-stage" class="w-full h-full max-w-[340px] flex items-center justify-center transition-transform duration-500">
+                <!-- SVG sản phẩm chi tiết render bằng JS -->
+              </div>
+              
+              <!-- Nút phóng to chất vải -->
+              <button onclick="toggleFabricZoom()" class="absolute bottom-4 right-4 px-4 py-2 rounded-full bg-white/95 hover:bg-ink hover:text-white text-ink border border-borderLight text-xs font-bold shadow-md transition-all">
+                🔍 Soi chất liệu & chi tiết
+              </button>
+
+              <!-- Lớp phủ mô tả chất vải -->
+              <div id="fabric-zoom-overlay" class="hidden absolute inset-0 bg-white/95 backdrop-blur-md z-20 p-8 flex flex-col justify-center items-center text-center">
+                <div id="pdp-fabric-macro-svg" class="w-32 h-32 rounded-3xl border-4 border-cobalt shadow-lg mb-4 overflow-hidden bg-stone-50 flex items-center justify-center p-2">
+                </div>
+                <span class="text-xs font-extrabold text-cobalt uppercase mb-1">CHẤT LIỆU ĐƯỢC TUYỂN CHỌN KỸ</span>
+                <h4 id="pdp-fabric-title" class="font-extrabold text-xl text-ink mb-2">Chất Dạ Ép 2 Lớp Dày Dặn Mềm Mịn</h4>
+                <p id="pdp-fabric-detail-text" class="text-subtext text-sm max-w-md mb-5 leading-relaxed">
+                  Lớp ngoài dạ mịn đứng phom không xù lông, bên trong có lớp lót lụa mềm mại giúp giữ ấm tốt mà mặc vẫn nhẹ tênh.
+                </p>
+                <button onclick="toggleFabricZoom()" class="px-6 py-2.5 rounded-2xl bg-ink text-white font-bold text-xs">
+                  Đóng lại
+                </button>
+              </div>
+            </div>
+
+            <!-- CHẾ ĐỘ 2: THỬ ĐỒ LÊN DÁNG ẢO (VIRTUAL TRY-ON MÔ PHỎNG TRỰC QUAN) -->
+            <div id="pdp-tryon-stage" class="hidden bg-canvas p-5 sm:p-6 pt-16 sm:pt-16">
+              <div class="grid sm:grid-cols-12 gap-5 items-center">
+                
+                <!-- Khung nhân vật mặc đúng sản phẩm đang xem -->
+                <div class="sm:col-span-7 relative rounded-2xl overflow-hidden aspect-[3/4] bg-gradient-to-b from-amber-50 via-white to-stone-200 border-2 border-cobalt shadow-md flex items-center justify-center p-4">
+                  <div id="pdp-tryon-avatar-box" class="w-full h-full flex items-center justify-center transition-all duration-300">
+                    <!-- SVG người mẫu mặc sản phẩm hiện tại render bằng JS -->
+                  </div>
+                  <img id="pdp-tryon-custom-photo" src="" alt="Ảnh cá nhân" class="hidden w-full h-full object-cover rounded-xl">
+                  
+                  <!-- Hiệu ứng tia quét khi đổi dáng/tải ảnh -->
+                  <div id="tryon-scan-bar" class="hidden tryon-scanner absolute left-0 right-0 h-1 bg-acid shadow-[0_0_15px_#CCFF00] z-20"></div>
+
+                  <!-- Nhãn nhận xét phom dáng ngay trên ảnh -->
+                  <div class="absolute bottom-3 left-3 right-3 bg-ink/90 backdrop-blur-md text-white p-3 rounded-xl text-xs">
+                    <div class="flex items-center justify-between mb-1">
+                      <span class="font-extrabold text-acid" id="tryon-profile-title">Dáng cân đối (1m62 - 50kg)</span>
+                      <span class="text-[10px] bg-white/20 px-2 py-0.5 rounded" id="tryon-size-badge">Mặc Size M</span>
+                    </div>
+                    <p id="tryon-styling-note" class="text-gray-200 text-[11px] leading-snug">
+                      Phom áo dài ngang hông hack chân cực đỉnh, cổ cao giữ ấm thanh lịch và tay kẻ caro tạo điểm nhấn nổi bật.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Bảng điều khiển chọn dáng hoặc tải ảnh cá nhân -->
+                <div class="sm:col-span-5 space-y-3.5">
+                  <div>
+                    <span class="text-[11px] font-extrabold text-cobalt uppercase">BƯỚC 1: CHỌN DÁNG CỦA BẠN</span>
+                    <h3 class="font-extrabold text-lg text-ink mt-0.5">Xem Phom Dáng Thực Tế</h3>
+                  </div>
+
+                  <div class="space-y-2">
+                    <button onclick="selectTryOnBody('slim')" id="body-btn-slim" class="tryon-body-btn w-full text-left p-3 rounded-2xl bg-white border border-borderLight hover:border-cobalt transition-all">
+                      <div class="font-bold text-xs text-ink">1. Dáng nhỏ nhắn (1m52 - 44kg)</div>
+                      <div class="text-[11px] text-subtext mt-0.5">Mặc size S • Gọn gàng, tôn chiều cao</div>
+                    </button>
+
+                    <button onclick="selectTryOnBody('average')" id="body-btn-average" class="tryon-body-btn w-full text-left p-3 rounded-2xl bg-blue-50/70 border-2 border-cobalt transition-all">
+                      <div class="font-bold text-xs text-ink">2. Dáng cân đối (1m62 - 50kg)</div>
+                      <div class="text-[11px] text-subtext mt-0.5">Mặc size M • Chuẩn form mẫu mặc</div>
+                    </button>
+
+                    <button onclick="selectTryOnBody('oversize')" id="body-btn-oversize" class="tryon-body-btn w-full text-left p-3 rounded-2xl bg-white border border-borderLight hover:border-cobalt transition-all">
+                      <div class="font-bold text-xs text-ink">3. Dáng cao / Đầy đặn (1m70 - 64kg)</div>
+                      <div class="text-[11px] text-subtext mt-0.5">Mặc size L/XL • Thoải mái, che khuyết điểm</div>
+                    </button>
+                  </div>
+
+                  <!-- Tải ảnh cá nhân lên thử -->
+                  <div class="pt-2 border-t border-borderLight">
+                    <label class="cursor-pointer w-full py-3 px-4 rounded-2xl bg-ink hover:bg-cobalt text-white font-bold text-xs transition-all flex items-center justify-center gap-2 shadow-sm">
+                      <span>📷 Tải ảnh của bạn lên thử</span>
+                      <input type="file" accept="image/*" class="hidden" onchange="handlePersonalTryOnUpload(event)">
+                    </label>
+                    <p class="text-[10px] text-subtext text-center mt-1.5">Ảnh xử lý ngay trên trình duyệt, bảo mật 100%.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Thumbnails góc chụp bên dưới -->
+            <div class="grid grid-cols-3 gap-2.5 p-3.5 bg-white border-t border-borderLight">
+              <button onclick="setPdpAngle(0)" class="pdp-thumb-btn py-2.5 px-3 rounded-xl bg-blue-50 border border-cobalt text-xs font-bold text-cobalt text-center transition-all">
+                Tổng thể mẫu
+              </button>
+              <button onclick="setPdpAngle(1)" class="pdp-thumb-btn py-2.5 px-3 rounded-xl bg-canvas border border-borderLight text-xs font-semibold text-subtext hover:text-ink text-center transition-all">
+                Phom dáng chuẩn
+              </button>
+              <button onclick="setPdpAngle(2)" class="pdp-thumb-btn py-2.5 px-3 rounded-xl bg-canvas border border-borderLight text-xs font-semibold text-subtext hover:text-ink text-center transition-all">
+                Phóng to chi tiết
+              </button>
+            </div>
+          </div>
+
+          <!-- ĐÁNH GIÁ THỰC TẾ TỪ KHÁCH HÀNG TRẺ VIỆT NAM -->
+          <div class="bg-white border border-borderLight rounded-3xl p-5 sm:p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 id="pdp-review-header" class="font-extrabold text-base text-ink">Đánh giá từ khách đã mua (4.7/5 ⭐)</h3>
+              <span id="pdp-sold-badge" class="text-xs font-bold text-cobalt bg-blue-50 px-3 py-1 rounded-full">Đã bán 5.360</span>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div class="p-4 rounded-2xl bg-canvas border border-borderLight space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-xs text-ink">Thảo Vy</span>
+                  <span class="text-[11px] font-semibold bg-white px-2 py-0.5 rounded-md border border-borderLight text-subtext">1m58, 46kg • Size M</span>
+                </div>
+                <p class="text-xs text-subtext leading-relaxed">
+                  "Hàng nhận về y hình luôn ạ! Chất dày dặn, đường may chắc chắn, lên form siêu xinh và tôn dáng. Sẽ ủng hộ shop thêm màu khác!"
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-canvas border border-borderLight space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-xs text-ink">Khánh Linh</span>
+                  <span class="text-[11px] font-semibold bg-white px-2 py-0.5 rounded-md border border-borderLight text-subtext">1m65, 54kg • Size L</span>
+                </div>
+                <p class="text-xs text-subtext leading-relaxed">
+                  "Giao hàng nhanh, đóng gói thơm tho. Mặc đi chơi Noel hay Tết đều nổi bật, phối với quần short hay chân váy đều hợp hết."
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CỘT PHẢI: THÔNG TIN MUA HÀNG & CHỌN SIZE CHUẨN KHÔNG CẦN ĐO (5 cols) -->
+        <div class="lg:col-span-5 space-y-5">
+          
+          <!-- Tên sản phẩm, Tag & Giá -->
+          <div class="bg-white border border-borderLight rounded-3xl p-6 space-y-4 shadow-xs">
+            <div class="flex items-center justify-between gap-2">
+              <span id="pdp-sku-tag" class="text-xs font-bold text-cobalt bg-blue-50 px-2.5 py-1 rounded-lg">Mã: NP-01</span>
+              <span class="text-xs font-bold text-emerald-600 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Sẵn hàng giao nhanh 24h
+              </span>
+            </div>
+
+            <h1 id="pdp-title" class="font-extrabold text-2xl sm:text-3xl text-ink vn-heading">
+              Áo Khoác Dạ Cúc Bấm Cổ Cao Phối Tay Kẻ Caro Nữ
+            </h1>
+
+            <div class="flex items-center gap-3 flex-wrap">
+              <span id="pdp-price" class="font-display font-extrabold text-2xl sm:text-3xl text-coral">208.000₫</span>
+              <span id="pdp-old-price" class="text-sm text-subtext line-through">300.000₫</span>
+              <span id="pdp-discount-badge" class="bg-coral text-white font-extrabold text-[11px] px-2.5 py-0.5 rounded-md">-31%</span>
+            </div>
+
+            <p id="pdp-description" class="text-subtext text-sm leading-relaxed">
+              Áo khoác dạ 2 lớp thu đông cổ cao sang trọng, hàng cúc bấm kim loại chắc chắn cùng phần cổ tay phối kẻ caro trẻ trung, dễ phối cùng quần short hoặc chân váy.
+            </p>
+
+            <!-- Chọn màu sắc -->
+            <div class="pt-2">
+              <div class="text-xs mb-2">
+                <span class="text-subtext">Màu sắc: </span>
+                <strong id="selected-color-name" class="text-ink">Nâu Socola</strong>
+              </div>
+              <div id="pdp-color-swatches" class="flex items-center gap-2.5 flex-wrap">
+                <!-- Render bằng JS -->
+              </div>
+            </div>
+
+            <!-- Chọn Size + Số lượng -->
+            <div class="pt-2">
+              <div class="flex items-center justify-between text-xs mb-2">
+                <span class="text-subtext">Kích cỡ: <strong id="selected-size-label" class="text-ink">M</strong></span>
+                <span id="size-stock-warning" class="text-coral font-bold">Chỉ còn 5 sản phẩm</span>
+              </div>
+              <div class="grid grid-cols-4 gap-2" id="pdp-size-buttons">
+                <button onclick="selectPdpSize('S')" data-size="S" class="pdp-size-btn py-3 rounded-2xl bg-canvas border border-borderLight text-sm font-extrabold hover:border-ink transition-all">S</button>
+                <button onclick="selectPdpSize('M')" data-size="M" class="pdp-size-btn py-3 rounded-2xl bg-ink text-white border border-ink text-sm font-extrabold transition-all">M</button>
+                <button onclick="selectPdpSize('L')" data-size="L" class="pdp-size-btn py-3 rounded-2xl bg-canvas border border-borderLight text-sm font-extrabold hover:border-ink transition-all">L</button>
+                <button onclick="selectPdpSize('XL')" data-size="XL" class="pdp-size-btn py-3 rounded-2xl bg-canvas border border-borderLight text-sm font-extrabold hover:border-ink transition-all">XL</button>
+              </div>
+            </div>
+
+            <!-- Bộ chọn số lượng & Nút Mua Hàng -->
+            <div class="pt-3 space-y-3">
+              <div class="flex items-center gap-3">
+                <!-- Stepper số lượng -->
+                <div class="flex items-center justify-between bg-canvas border border-borderLight rounded-2xl px-3 py-3 w-32 font-extrabold text-sm">
+                  <button onclick="changePdpQty(-1)" class="w-6 text-subtext hover:text-ink">−</button>
+                  <span id="pdp-qty-val">1</span>
+                  <button onclick="changePdpQty(1)" class="w-6 text-subtext hover:text-cobalt">+</button>
+                </div>
+
+                <button onclick="addCurrentPdpToCart(false)" class="flex-1 py-3.5 px-4 rounded-2xl bg-canvas hover:bg-gray-200/80 border border-ink text-ink font-extrabold text-xs tracking-wide transition-all">
+                  Thêm vào giỏ hàng
+                </button>
+              </div>
+
+              <button onclick="addCurrentPdpToCart(true)" class="w-full py-4 px-5 rounded-2xl bg-cobalt hover:bg-cobaltDark text-white font-extrabold text-sm tracking-wide transition-all shadow-lg shadow-cobalt/25">
+                Mua ngay • Nhận hàng thanh toán (COD)
+              </button>
+            </div>
+          </div>
+
+          <!-- =============================================================== -->
+          <!-- WIDGET: CHỌN SIZE CHUẨN KHÔNG CẦN ĐO (SMART SIZE ADVISOR)       -->
+          <!-- =============================================================== -->
+          <div class="rounded-3xl bg-white border-2 border-cobalt/25 p-5 sm:p-6 space-y-4 shadow-xs">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-8 h-8 rounded-xl bg-blue-50 text-cobalt flex items-center justify-center text-base">📐</span>
+                <div>
+                  <h3 class="font-extrabold text-base text-ink">Chọn Size Chuẩn Không Cần Đo</h3>
+                  <p class="text-[11px] text-subtext">Kéo thông số để hệ thống gợi ý form chuẩn nhất</p>
+                </div>
+              </div>
+              <span class="bg-acid text-ink font-extrabold text-[10px] px-2.5 py-1 rounded-full">CHUẨN 98%</span>
+            </div>
+
+            <!-- Sliders Chiều cao & Cân nặng -->
+            <div class="grid grid-cols-2 gap-4 pt-1">
+              <div class="p-3 rounded-2xl bg-canvas border border-borderLight">
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-subtext font-medium">Chiều cao</span>
+                  <span id="height-val" class="font-display font-extrabold text-cobalt">162 cm</span>
+                </div>
+                <input type="range" id="input-height" min="145" max="185" value="162" oninput="calculateYouthSize()" class="w-full">
+              </div>
+
+              <div class="p-3 rounded-2xl bg-canvas border border-borderLight">
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-subtext font-medium">Cân nặng</span>
+                  <span id="weight-val" class="font-display font-extrabold text-cobalt">50 kg</span>
+                </div>
+                <input type="range" id="input-weight" min="38" max="85" value="50" oninput="calculateYouthSize()" class="w-full">
+              </div>
+            </div>
+
+            <!-- CHẾ ĐỘ 2: THỬ ĐỒ LÊN DÁNG ẢO (VIRTUAL TRY-ON THÂN THIỆN) -->
+            <div id="pdp-tryon-stage" class="hidden bg-canvas p-5 sm:p-6 pt-16 sm:pt-16">
+              <div class="grid sm:grid-cols-12 gap-5 items-center">
+                
+                <!-- Khung ảnh kết quả thử đồ -->
+                <div class="sm:col-span-7 relative rounded-2xl overflow-hidden aspect-[3/4] bg-white border-2 border-cobalt shadow-md">
+                  <img id="tryon-result-image" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85" alt="Thử đồ lên dáng" class="w-full h-full object-cover transition-all duration-300">
+                  
+                  <!-- Hiệu ứng tia quét khi đổi dáng/tải ảnh -->
+                  <div id="tryon-scan-bar" class="hidden tryon-scanner absolute left-0 right-0 h-1 bg-acid shadow-[0_0_15px_#CCFF00] z-20"></div>
+
+                  <!-- Nhãn nhận xét phom dáng ngay trên ảnh -->
+                  <div class="absolute bottom-3 left-3 right-3 bg-ink/90 backdrop-blur-md text-white p-3 rounded-xl text-xs">
+                    <div class="flex items-center justify-between mb-1">
+                      <span class="font-extrabold text-acid" id="tryon-profile-title">Dáng cân đối (1m68 - 58kg)</span>
+                      <span class="text-[10px] bg-white/20 px-2 py-0.5 rounded">Mặc Size L</span>
+                    </div>
+                    <p id="tryon-styling-note" class="text-gray-200 text-[11px] leading-snug">
+                      Che khuyết điểm bụng tốt, phần vai rũ nhẹ chuẩn form Hàn / Local Brand, chiều dài áo ngang hông cực tôn dáng.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Bảng điều khiển chọn dáng hoặc tải ảnh cá nhân -->
+                <div class="sm:col-span-5 space-y-3.5">
+                  <div>
+                    <span class="text-[11px] font-extrabold text-cobalt uppercase">BƯỚC 1: CHỌN DÁNG CỦA BẠN</span>
+                    <h3 class="font-extrabold text-lg text-ink mt-0.5">Xem Áo Lên Dáng Thực Tế</h3>
+                  </div>
+
+                  <div class="space-y-2">
+                    <button onclick="selectTryOnBody('slim')" id="body-btn-slim" class="tryon-body-btn w-full text-left p-3 rounded-2xl bg-white border border-borderLight hover:border-cobalt transition-all">
+                      <div class="font-bold text-xs text-ink">1. Dáng mảnh (1m58 - 46kg)</div>
+                      <div class="text-[11px] text-subtext mt-0.5">Mặc size M • Giấu quần năng động</div>
+                    </button>
+
+                    <button onclick="selectTryOnBody('average')" id="body-btn-average" class="tryon-body-btn w-full text-left p-3 rounded-2xl bg-blue-50/70 border-2 border-cobalt transition-all">
+                      <div class="font-bold text-xs text-ink">2. Dáng cân đối (1m68 - 58kg)</div>
+                      <div class="text-[11px] text-subtext mt-0.5">Mặc size L • Vai rũ chuẩn form</div>
+                    </button>
+
+                    <button onclick="selectTryOnBody('oversize')" id="body-btn-oversize" class="tryon-body-btn w-full text-left p-3 rounded-2xl bg-white border border-borderLight hover:border-cobalt transition-all">
+                      <div class="font-bold text-xs text-ink">3. Dáng đầy đặn / Oversize (1m75 - 72kg)</div>
+                      <div class="text-[11px] text-subtext mt-0.5">Mặc size XL • Che khuyết điểm bụng tốt</div>
+                    </button>
+                  </div>
+
+                  <!-- Tải ảnh cá nhân lên thử -->
+                  <div class="pt-2 border-t border-borderLight">
+                    <label class="cursor-pointer w-full py-3 px-4 rounded-2xl bg-ink hover:bg-cobalt text-white font-bold text-xs transition-all flex items-center justify-center gap-2 shadow-sm">
+                      <span>📷 Tải ảnh của bạn lên thử</span>
+                      <input type="file" accept="image/*" class="hidden" onchange="handlePersonalTryOnUpload(event)">
+                    </label>
+                    <p class="text-[10px] text-subtext text-center mt-1.5">Ảnh của bạn được xử lý trực tiếp trên trình duyệt, bảo mật 100%.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Thumbnails góc chụp bên dưới -->
+            <div class="grid grid-cols-3 gap-2.5 p-3.5 bg-white border-t border-borderLight">
+              <button onclick="setPdpAngle(0)" class="pdp-thumb-btn py-2.5 px-3 rounded-xl bg-blue-50 border border-cobalt text-xs font-bold text-cobalt text-center transition-all">
+                Mặt trước áo
+              </button>
+              <button onclick="setPdpAngle(1)" class="pdp-thumb-btn py-2.5 px-3 rounded-xl bg-canvas border border-borderLight text-xs font-semibold text-subtext hover:text-ink text-center transition-all">
+                Phom dáng tổng thể
+              </button>
+              <button onclick="setPdpAngle(2)" class="pdp-thumb-btn py-2.5 px-3 rounded-xl bg-canvas border border-borderLight text-xs font-semibold text-subtext hover:text-ink text-center transition-all">
+                Chi tiết hình in & cổ bo
+              </button>
+            </div>
+          </div>
+
+          <!-- ĐÁNH GIÁ THỰC TẾ TỪ KHÁCH HÀNG TRẺ VIỆT NAM -->
+          <div class="bg-white border border-borderLight rounded-3xl p-5 sm:p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-extrabold text-base text-ink">Feedback từ hội mặc đẹp (4.9/5 ⭐)</h3>
+              <span class="text-xs font-bold text-cobalt bg-blue-50 px-3 py-1 rounded-full">128 đánh giá thật</span>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div class="p-4 rounded-2xl bg-canvas border border-borderLight space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-xs text-ink">Minh Anh</span>
+                  <span class="text-[11px] font-semibold bg-white px-2 py-0.5 rounded-md border border-borderLight text-subtext">1m60, 48kg • Size M</span>
+                </div>
+                <p class="text-xs text-subtext leading-relaxed">
+                  "Vải cotton 250gsm dày dặn cực kỳ, mình giặt máy 4-5 lần rồi mà cổ bo vẫn ôm khít không bị nhão. Mặc giấu quần với chân váy xếp ly siêu xinh!"
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-canvas border border-borderLight space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-xs text-ink">Hoàng Nam</span>
+                  <span class="text-[11px] font-semibold bg-white px-2 py-0.5 rounded-md border border-borderLight text-subtext">1m74, 68kg • Size L</span>
+                </div>
+                <p class="text-xs text-subtext leading-relaxed">
+                  "Form boxy chuẩn đét, chiều dài áo vừa ngang thắt lưng nên nhìn chân dài hơn hẳn. Hình in sắc nét, mặc đi cà phê với bạn ai cũng hỏi mua ở đâu."
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CỘT PHẢI: THÔNG TIN MUA HÀNG & CHỌN SIZE CHUẨN KHÔNG CẦN ĐO (5 cols) -->
+        <div class="lg:col-span-5 space-y-5">
+          
+          <!-- Tên sản phẩm, Tag & Giá -->
+          <div class="bg-white border border-borderLight rounded-3xl p-6 space-y-4 shadow-xs">
+            <div class="flex items-center justify-between gap-2">
+              <span id="pdp-sku-tag" class="text-xs font-bold text-cobalt bg-blue-50 px-2.5 py-1 rounded-lg">Mã: NP-TS01</span>
+              <span class="text-xs font-bold text-emerald-600 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Còn hàng giao ngay
+              </span>
+            </div>
+
+            <h1 id="pdp-title" class="font-extrabold text-2xl sm:text-3xl text-ink vn-heading">
+              Áo Thun Boxy 'Sài Gòn Nhịp Thở' 250GSM
+            </h1>
+
+            <div class="flex items-center gap-3">
+              <span id="pdp-price" class="font-display font-extrabold text-2xl sm:text-3xl text-cobalt">289.000₫</span>
+              <span id="pdp-old-price" class="text-sm text-subtext line-through">350.000₫</span>
+              <span class="bg-coral text-white font-extrabold text-[11px] px-2 py-0.5 rounded-md">-17%</span>
+            </div>
+
+            <p id="pdp-description" class="text-subtext text-sm leading-relaxed">
+              Thiết kế lấy cảm hứng từ nhịp sống năng động của giới trẻ Sài Gòn. Form Boxy hiện đại (ngang rộng, dài vừa chạm hông) giúp hack dáng tối đa cho cả nam và nữ.
+            </p>
+
+            <!-- Chọn màu sắc -->
+            <div class="pt-2">
+              <div class="text-xs mb-2">
+                <span class="text-subtext">Màu sắc: </span>
+                <strong id="selected-color-name" class="text-ink">Trắng Kem Vintage</strong>
+              </div>
+              <div id="pdp-color-swatches" class="flex items-center gap-2.5">
+                <!-- Render bằng JS -->
+              </div>
+            </div>
+
+            <!-- Chọn Size + Số lượng -->
+            <div class="pt-2">
+              <div class="flex items-center justify-between text-xs mb-2">
+                <span class="text-subtext">Kích cỡ: <strong id="selected-size-label" class="text-ink">L</strong></span>
+                <span id="size-stock-warning" class="text-coral font-bold">Chỉ còn 4 áo cuối</span>
+              </div>
+              <div class="grid grid-cols-4 gap-2" id="pdp-size-buttons">
+                <button onclick="selectPdpSize('S')" data-size="S" class="pdp-size-btn py-3 rounded-2xl bg-canvas border border-borderLight text-sm font-extrabold hover:border-ink transition-all">S</button>
+                <button onclick="selectPdpSize('M')" data-size="M" class="pdp-size-btn py-3 rounded-2xl bg-canvas border border-borderLight text-sm font-extrabold hover:border-ink transition-all">M</button>
+                <button onclick="selectPdpSize('L')" data-size="L" class="pdp-size-btn py-3 rounded-2xl bg-ink text-white border border-ink text-sm font-extrabold transition-all">L</button>
+                <button onclick="selectPdpSize('XL')" data-size="XL" class="pdp-size-btn py-3 rounded-2xl bg-canvas border border-borderLight text-sm font-extrabold hover:border-ink transition-all">XL</button>
+              </div>
+            </div>
+
+            <!-- Bộ chọn số lượng & Nút Mua Hàng -->
+            <div class="pt-3 space-y-3">
+              <div class="flex items-center gap-3">
+                <!-- Stepper số lượng -->
+                <div class="flex items-center justify-between bg-canvas border border-borderLight rounded-2xl px-3 py-3 w-32 font-extrabold text-sm">
+                  <button onclick="changePdpQty(-1)" class="w-6 text-subtext hover:text-ink">−</button>
+                  <span id="pdp-qty-val">1</span>
+                  <button onclick="changePdpQty(1)" class="w-6 text-subtext hover:text-cobalt">+</button>
+                </div>
+
+                <button onclick="addCurrentPdpToCart(false)" class="flex-1 py-3.5 px-4 rounded-2xl bg-canvas hover:bg-gray-200/80 border border-ink text-ink font-extrabold text-xs tracking-wide transition-all">
+                  Thêm vào giỏ hàng
+                </button>
+              </div>
+
+              <button onclick="addCurrentPdpToCart(true)" class="w-full py-4 px-5 rounded-2xl bg-cobalt hover:bg-cobaltDark text-white font-extrabold text-sm tracking-wide transition-all shadow-lg shadow-cobalt/25">
+                Mua ngay • Nhận hàng thanh toán (COD)
+              </button>
+            </div>
+          </div>
+
+          <!-- =============================================================== -->
+          <!-- WIDGET: CHỌN SIZE CHUẨN KHÔNG CẦN ĐO (SMART SIZE ADVISOR)       -->
+          <!-- =============================================================== -->
+          <div class="rounded-3xl bg-white border-2 border-cobalt/25 p-5 sm:p-6 space-y-4 shadow-xs">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-8 h-8 rounded-xl bg-blue-50 text-cobalt flex items-center justify-center text-base">📐</span>
+                <div>
+                  <h3 class="font-extrabold text-base text-ink">Chọn Size Chuẩn Không Cần Đo</h3>
+                  <p class="text-[11px] text-subtext">Kéo thông số để hệ thống gợi ý form chuẩn nhất</p>
+                </div>
+              </div>
+              <span class="bg-acid text-ink font-extrabold text-[10px] px-2.5 py-1 rounded-full">CHUẨN 98%</span>
+            </div>
+
+            <!-- Sliders Chiều cao & Cân nặng -->
+            <div class="grid grid-cols-2 gap-4 pt-1">
+              <div class="p-3 rounded-2xl bg-canvas border border-borderLight">
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-subtext font-medium">Chiều cao</span>
+                  <span id="height-val" class="font-display font-extrabold text-cobalt">168 cm</span>
+                </div>
+                <input type="range" id="input-height" min="145" max="190" value="168" oninput="calculateYouthSize()" class="w-full">
+              </div>
+
+              <div class="p-3 rounded-2xl bg-canvas border border-borderLight">
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-subtext font-medium">Cân nặng</span>
+                  <span id="weight-val" class="font-display font-extrabold text-cobalt">58 kg</span>
+                </div>
+                <input type="range" id="input-weight" min="38" max="95" value="58" oninput="calculateYouthSize()" class="w-full">
+              </div>
+            </div>
+
+            <!-- Sở thích mặc -->
+            <div>
+              <span class="text-xs font-semibold text-subtext block mb-2">Gu mặc của bạn:</span>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="setFitPreference('regular')" id="pref-regular" class="pref-btn py-2.5 px-3 rounded-xl bg-canvas border border-borderLight text-xs font-bold text-subtext hover:text-ink transition-all">
+                  Mặc vừa vặn
+                </button>
+                <button onclick="setFitPreference('oversize')" id="pref-oversize" class="pref-btn py-2.5 px-3 rounded-xl bg-blue-50 border-2 border-cobalt text-xs font-extrabold text-cobalt transition-all">
+                  Mặc rộng thoải mái (Oversize)
+                </button>
+              </div>
+            </div>
+
+            <!-- Kết quả tư vấn -->
+            <div class="p-4 rounded-2xl bg-ink text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-1">
+                <div class="text-xs font-extrabold text-acid" id="size-rec-headline">
+                  Gợi ý chuẩn nhất cho bạn: Size L
+                </div>
+                <p id="size-rec-reason" class="text-xs text-gray-300 leading-relaxed">
+                  Với 1m68 và 58kg, chọn Size L sẽ cho độ rũ vai chuẩn form Boxy, mặc cực kỳ thoải mái khi vận động.
+                </p>
+              </div>
+              <button onclick="applyRecommendedSize()" class="shrink-0 px-4 py-2.5 rounded-xl bg-acid hover:bg-white text-ink font-extrabold text-xs transition-all">
+                Áp dụng Size
+              </button>
+            </div>
+
+            <!-- Bảng thông số mở rộng (Expandable Table) -->
+            <div class="pt-1">
+              <button onclick="toggleSizeTable()" class="w-full flex items-center justify-between text-xs font-bold text-subtext hover:text-ink py-1">
+                <span>Xem bảng thông số chi tiết (cm)</span>
+                <span id="size-table-arrow">+ Mở bảng</span>
+              </button>
+              <div id="size-chart-table" class="hidden mt-2 pt-2 border-t border-borderLight text-xs">
+                <table class="w-full text-left">
+                  <thead>
+                    <tr class="text-subtext border-b border-borderLight">
+                      <th class="py-1.5">Size</th>
+                      <th class="py-1.5">Dài áo</th>
+                      <th class="py-1.5">Rộng ngực</th>
+                      <th class="py-1.5">Ngang vai</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-borderLight text-ink font-medium">
+                    <tr><td class="py-1.5 font-extrabold">S</td><td>66 cm</td><td>54 cm</td><td>50 cm</td></tr>
+                    <tr><td class="py-1.5 font-extrabold">M</td><td>69 cm</td><td>56 cm</td><td>52 cm</td></tr>
+                    <tr><td class="py-1.5 font-extrabold">L</td><td>72 cm</td><td>58 cm</td><td>54 cm</td></tr>
+                    <tr><td class="py-1.5 font-extrabold">XL</td><td>75 cm</td><td>60 cm</td><td>56 cm</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- NGĂN KÉO GIỎ HÀNG (SLIDE-OVER CART DRAWER + FREE SHIP PROGRESS BAR)   -->
+  <!-- ===================================================================== -->
+  <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 bg-ink/50 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+  
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white border-l border-borderLight z-50 transform translate-x-full transition-transform duration-300 flex flex-col justify-between shadow-2xl">
+    
+    <!-- Header Giỏ hàng + Thanh tiến trình Freeship -->
+    <div class="p-5 border-b border-borderLight space-y-3.5">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <h2 class="font-extrabold text-xl text-ink">Giỏ Hàng Của Bạn</h2>
+          <span id="drawer-count-pill" class="bg-cobalt text-white font-extrabold text-xs px-2.5 py-0.5 rounded-full">2</span>
+        </div>
+        <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-canvas hover:bg-gray-200 flex items-center justify-center font-bold text-ink">✕</button>
+      </div>
+
+      <!-- Free Shipping Progress Bar (Mốc 499.000₫) -->
+      <div class="p-3 rounded-2xl bg-canvas border border-borderLight space-y-2">
+        <div class="flex items-center justify-between text-xs">
+          <span id="freeship-text" class="font-bold text-ink">🎉 Bạn đã được MIỄN PHÍ VẬN CHUYỂN!</span>
+          <span id="freeship-percent" class="font-display font-extrabold text-cobalt">100%</span>
+        </div>
+        <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+          <div id="freeship-bar" class="h-full bg-cobalt rounded-full transition-all duration-500" style="width: 100%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Danh sách sản phẩm trong giỏ -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3">
+      <!-- Render bằng JS -->
+    </div>
+
+    <!-- Nhập mã Voucher & Tổng thanh toán -->
+    <div class="p-5 border-t border-borderLight bg-canvas space-y-4">
+      <!-- Ô nhập mã giảm giá -->
+      <div class="flex gap-2">
+        <input type="text" id="voucher-input" placeholder="Nhập mã (VD: NETPHO10)" class="flex-1 px-3.5 py-2.5 rounded-xl bg-white border border-borderLight text-xs font-semibold text-ink focus:outline-none focus:border-cobalt uppercase">
+        <button onclick="applyCartVoucher()" class="px-4 py-2.5 rounded-xl bg-ink hover:bg-cobalt text-white font-bold text-xs transition-all">
+          Áp dụng
+        </button>
+      </div>
+      <div id="voucher-status-msg" class="hidden text-[11px] font-bold text-emerald-600">
+        ✓ Đã áp dụng mã giảm thêm 30.000₫!
+      </div>
+
+      <div class="space-y-1.5 text-xs">
+        <div class="flex justify-between text-subtext">
+          <span>Tạm tính:</span>
+          <span id="cart-subtotal-price" class="font-semibold">0₫</span>
+        </div>
+        <div class="flex justify-between text-subtext">
+          <span>Phí giao hàng:</span>
+          <span id="cart-shipping-fee" class="font-bold text-emerald-600">Miễn phí</span>
+        </div>
+        <div id="cart-voucher-row" class="hidden flex justify-between text-coral font-bold">
+          <span>Mã giảm giá:</span>
+          <span>-30.000₫</span>
+        </div>
+        <div class="flex justify-between text-base font-extrabold text-ink pt-2 border-t border-borderLight">
+          <span>Tổng cộng:</span>
+          <span id="cart-total-price" class="font-display text-lg text-cobalt">0₫</span>
+        </div>
+      </div>
+
+      <button onclick="simulateCheckout()" class="w-full py-4 rounded-2xl bg-cobalt hover:bg-cobaltDark text-white font-extrabold text-xs tracking-wide transition-all shadow-lg shadow-cobalt/25">
+        Chốt Đơn Ngay (COD / Chuyển Khoản VietQR)
+      </button>
+    </div>
+  </aside>
+
+  <!-- TOAST THÔNG BÁO -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-ink text-white px-5 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3 max-w-sm border border-white/10">
+      <span class="w-6 h-6 rounded-full bg-acid text-ink flex items-center justify-center font-extrabold text-xs shrink-0">✓</span>
+      <p id="toast-message" class="text-xs font-semibold leading-snug"></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-borderLight py-10 mt-14 bg-white text-xs text-subtext">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-extrabold text-sm text-ink">NÉT PHỐ STUDIO</span>
+        <span>• Thời trang Local Brand dành cho giới trẻ Việt (13–30 tuổi).</span>
+      </div>
+      <div>IG / TikTok: @netpho.vn • Đổi size tận nhà trong 7 ngày</div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT LOGIC: TỦ ĐỒ MIX-MATCH, THỬ ĐỒ ẢO, CHỌN SIZE & GIỎ HÀNG    -->
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT LOGIC: 9 SẢN PHẨM MỚI, SVG THỜI TRANG CHI TIẾT & MIX-MATCH -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. BỘ SƯU TẬP 9 SẢN PHẨM TỪ ẢNH CỦA NGƯỜI DÙNG + PHỤ KIỆN PHỐI KÈM
+    const PRODUCTS = [
+      {
+        id: 'coat-caro',
+        sku: 'NP-01',
+        name: 'Áo Khoác Dạ Cúc Bấm Cổ Cao Phối Tay Kẻ Caro Nữ',
+        storeCategory: 'outerwear',
+        studioCategory: 'tops',
+        slot: 'top',
+        fitTag: 'DẠ 2 LỚP',
+        price: 208000,
+        oldPrice: 300000,
+        rating: 4.7,
+        soldText: '5.360',
+        garmentType: 'coat-caro',
+        garmentColor: '#4A3525',
+        accentColor: '#D6C7B2',
+        colorName: 'Nâu Socola',
+        colors: [
+          { name: 'Nâu Socola', hex: '#4A3525' },
+          { name: 'Đen Than', hex: '#27272A' },
+          { name: 'Trắng Kem', hex: '#F5F0E6' }
+        ],
+        stock: { S: 7, M: 5, L: 6, XL: 4 },
+        fabricTitle: 'Dạ Ép Mịn 2 Lớp Phối Cổ Tay Caro',
+        fabricDetail: 'Chất dạ ép dày dặn 2 lớp giữ ấm tốt cho mùa Thu Đông & Tết, điểm nhấn cổ trụ cao cúc bấm kim loại và gập cổ tay kẻ caro cực trẻ trung.',
+        description: 'Áo khoác dạ 2 lớp thu đông cổ cao sang trọng, hàng cúc bấm kim loại chắc chắn cùng phần cổ tay phối kẻ caro trẻ trung, dễ phối cùng quần short hoặc chân váy.'
+      },
+      {
+        id: 'set-richclub',
+        sku: 'NP-02',
+        name: 'Set Nỉ Bông Thu Đông Rich Club',
+        storeCategory: 'set-shorts',
+        studioCategory: 'tops',
+        slot: 'top',
+        fitTag: 'SET 2 MÓN',
+        price: 127037,
+        oldPrice: 149000,
+        rating: 4.5,
+        soldText: '2.827',
+        garmentType: 'set-richclub',
+        garmentColor: '#18181B',
+        accentColor: '#FFFFFF',
+        colorName: 'Đen Tuyền In Trắng',
+        colors: [
+          { name: 'Đen Tuyền In Trắng', hex: '#18181B' }
+        ],
+        stock: { S: 9, M: 8, L: 5, XL: 4 },
+        fabricTitle: 'Nỉ Bông Lót Ấm Mềm Mại Hàng L1',
+        fabricDetail: 'Set gồm áo hoodie zip dáng croptop dây rút trắng và quần nỉ ống rộng cạp cao in chữ RICH CLUB nổi bật phía sau lưng, hack dáng cực đỉnh.',
+        description: 'Trọn bộ set nỉ bông thu đông gồm áo khoác hoodie khóa kéo croptop và quần ống rộng cạp cao in chữ Rich Club cá tính, mặc đi học hay dạo phố đều chất.'
+      },
+      {
+        id: 'short-fur',
+        sku: 'NP-03',
+        name: 'Quần Short Phối Lông Xù Kèm Đai Lông',
+        storeCategory: 'set-shorts',
+        studioCategory: 'bottoms',
+        slot: 'bottom',
+        fitTag: 'KÈM ĐAI LÔNG',
+        price: 29888,
+        oldPrice: 65000,
+        rating: 4.5,
+        soldText: '12.500',
+        garmentType: 'short-fur',
+        garmentColor: '#5C4033',
+        accentColor: '#FAF5EB',
+        colorName: 'Nâu Phối Lông Kem',
+        colors: [
+          { name: 'Nâu Phối Lông Kem', hex: '#5C4033' },
+          { name: 'Đen Phối Lông Trắng', hex: '#1F2937' },
+          { name: 'Trắng Kem Toàn Bộ', hex: '#F7F3EB' }
+        ],
+        stock: { S: 15, M: 12, L: 10, XL: 8 },
+        fabricTitle: 'Chất Nỉ Mềm Phối Viền Lông Xù Ấm Áp',
+        fabricDetail: 'Quần short cạp cao kèm sẵn thắt lưng bọc lông xù đồng bộ và viền gấu lông mềm mại, tạo hiệu ứng đôi chân thon dài chuẩn style Noel & Tết.',
+        description: 'Quần short chất nỉ mềm mại phối viền lông xù ở gấu quần kèm đai lưng bọc lông đồng bộ, cực kỳ dễ phối cùng các mẫu áo khoác dạ hoặc cardigan.'
+      },
+      {
+        id: 'jacket-moofeel',
+        sku: 'NP-04',
+        name: 'Áo Khoác Da Lộn Moofeel Lót Lụa Dáng Ngắn',
+        storeCategory: 'outerwear',
+        studioCategory: 'tops',
+        slot: 'top',
+        fitTag: 'DA LỘN LÓT LỤA',
+        price: 396900,
+        oldPrice: 540000,
+        rating: 4.8,
+        soldText: '1.748',
+        garmentType: 'jacket-moofeel',
+        garmentColor: '#A89F81',
+        accentColor: '#3F3F46',
+        colorName: 'Nâu Rêu / Be Tây',
+        colors: [
+          { name: 'Nâu Rêu / Be Tây', hex: '#A89F81' },
+          { name: 'Đen Huyền Bí', hex: '#27272A' }
+        ],
+        stock: { S: 4, M: 5, L: 3, XL: 2 },
+        fabricTitle: 'Da Lộn Cao Cấp Lót Lụa Mềm Mịn',
+        fabricDetail: 'Bề mặt da lộn mịn màng chuẩn Hàn Quốc, bên trong lót lụa trơn cao cấp, thiết kế cổ bẻ 2 hàng khuy và dây thắt eo tôn vòng 2.',
+        description: 'Áo khoác da lộn Moofeel lót lụa cao cấp form ngắn thắt eo phong cách Hàn Quốc, cầu vai thanh lịch giúp tôn dáng cho cả các bạn nấm lùn 1m50.'
+      },
+      {
+        id: 'coat-raglan',
+        sku: 'NP-05',
+        name: 'Áo Khoác Dạ Cổ Cao Dáng Thụng Tay Raglan 2 Lớp',
+        storeCategory: 'outerwear',
+        studioCategory: 'tops',
+        slot: 'top',
+        fitTag: 'DEAL MỞ BÁN',
+        price: 469565,
+        oldPrice: 699000,
+        rating: 4.8,
+        soldText: '24',
+        garmentType: 'coat-raglan',
+        garmentColor: '#DFD3BE',
+        accentColor: '#4B3621',
+        colorName: 'Be Kem Hàn Quốc',
+        colors: [
+          { name: 'Be Kem Hàn Quốc', hex: '#DFD3BE' },
+          { name: 'Đen Cổ Điển', hex: '#18181B' },
+          { name: 'Nâu Tây', hex: '#6F4E37' },
+          { name: 'Trắng Sữa', hex: '#FAFAFA' },
+          { name: 'Xanh Bơ Nhạt', hex: '#B7C9A8' }
+        ],
+        stock: { S: 6, M: 6, L: 5, XL: 3 },
+        fabricTitle: 'Dạ Dày Dặn 2 Lớp Tay Raglan Phóng Khoáng',
+        fabricDetail: 'Thiết kế cổ cao 2 hàng cúc cổ điển kết hợp tay áo raglan dáng thụng có đai cài cổ tay, bảng 5 màu thời thượng dễ mặc.',
+        description: 'Áo khoác dạ nữ cổ cao dáng thụng tay kiểu Raglan dày dặn 2 lớp phong cách Hàn Quốc, che khuyết điểm bắp tay tốt và giữ ấm vượt trội.'
+      },
+      {
+        id: 'dress-vani',
+        sku: 'NP-06',
+        name: 'Đầm 2 Dây Dáng Dài Ren Hoa Vani Dress',
+        storeCategory: 'top-dress',
+        studioCategory: 'bottoms',
+        slot: 'bottom',
+        fitTag: 'ĐI TIỆC / BIỂN',
+        price: 315000,
+        oldPrice: 400000,
+        rating: 4.6,
+        soldText: '14.000',
+        garmentType: 'dress-vani',
+        garmentColor: '#FAF6EE',
+        accentColor: '#E5DEC9',
+        colorName: 'Trắng Kem Ren Hoa',
+        colors: [
+          { name: 'Trắng Kem Ren Hoa', hex: '#FAF6EE' }
+        ],
+        stock: { S: 8, M: 7, L: 4, XL: 3 },
+        fabricTitle: 'Ren Hoa Họa Tiết Tinh Xảo Kèm Lót Lụa',
+        fabricDetail: 'Thiết kế 2 dây mảnh nữ tính với phần thân trên có lớp lót ngắn ôm nhẹ, tà dưới ren hoa xuyên thấu thướt tha tạo hiệu ứng đôi chân dài miên man.',
+        description: 'Đầm 2 dây dáng dài phối ren hoa Vani Dress siêu xinh, nhẹ nhàng bay bổng phù hợp mặc đi tiệc, chụp ảnh kỷ yếu, hẹn hò hoặc đi biển.'
+      },
+      {
+        id: 'coat-belt',
+        sku: 'NP-07',
+        name: 'Áo Khoác Dạ Cổ Đứng Kèm Đai Thắt Eo Hàn Quốc',
+        storeCategory: 'outerwear',
+        studioCategory: 'tops',
+        slot: 'top',
+        fitTag: 'KÈM ĐAI EO',
+        price: 389000,
+        oldPrice: 650000,
+        rating: 4.7,
+        soldText: '10.500',
+        garmentType: 'coat-belt',
+        garmentColor: '#EFECE6',
+        accentColor: '#27272A',
+        colorName: 'Trắng Kem Sữa',
+        colors: [
+          { name: 'Trắng Kem Sữa', hex: '#EFECE6' },
+          { name: 'Nâu Socola', hex: '#4B3621' },
+          { name: 'Xám Than Chì', hex: '#4B5563' }
+        ],
+        stock: { S: 5, M: 4, L: 4, XL: 2 },
+        fabricTitle: 'Dạ Lông Cừu Ép Mịn Kèm Đai Buộc Nơ',
+        fabricDetail: 'Phom măng tô dáng ngắn trẻ trung với cổ đứng 2 cúc lệch cá tính và đai thắt eo đồng màu giúp tạo tỷ lệ cơ thể cân đối.',
+        description: 'Áo khoác dạ cổ đứng kèm đai thắt eo phong cách Hàn Quốc thanh lịch, có thể thắt nơ gọn gàng hoặc thả suông khoác ngoài đều sang trọng.'
+      },
+      {
+        id: 'jacket-kaki',
+        sku: 'NP-08',
+        name: 'Áo Khoác Kaki Nữ Cổ Bẻ Form Croptop 2 Lớp',
+        storeCategory: 'outerwear',
+        studioCategory: 'tops',
+        slot: 'top',
+        fitTag: 'BÁN CHẠY #4',
+        price: 118000,
+        oldPrice: 199000,
+        rating: 4.7,
+        soldText: '55.100',
+        garmentType: 'jacket-kaki',
+        garmentColor: '#4E3629',
+        accentColor: '#E5E7EB',
+        colorName: 'Nâu Đậm Vintage',
+        colors: [
+          { name: 'Nâu Đậm Vintage', hex: '#4E3629' },
+          { name: 'Kem Bơ', hex: '#EADBC8' },
+          { name: 'Trắng Ngà', hex: '#F5F5F4' },
+          { name: 'Đen Tuyền', hex: '#18181B' }
+        ],
+        stock: { S: 14, M: 11, L: 9, XL: 7 },
+        fabricTitle: 'Kaki Mềm 2 Lớp Bo Gấu Nhẹ Tôn Dáng',
+        fabricDetail: 'Chất kaki dày dặn 2 lớp đứng form, thiết kế cổ bẻ trẻ trung với chiều dài croptop vừa vặn tôn vòng eo khi phối cùng chân váy xếp ly hoặc quần ống rộng.',
+        description: 'Áo khoác kaki nữ cổ bẻ form croptop 2 lớp dày dặn trẻ trung, tôn dáng hack chiều cao cực đỉnh với 4 gam màu basic dễ phối mọi trang phục.'
+      },
+      {
+        id: 'top-offshoulder',
+        sku: 'NP-09',
+        name: 'Áo Trễ Vai Dáng Vát Xéo Phối Viền Lông Mềm Mại',
+        storeCategory: 'top-dress',
+        studioCategory: 'tops',
+        slot: 'top',
+        fitTag: 'SANG CHẢNH',
+        price: 325208,
+        oldPrice: 350888,
+        rating: 4.8,
+        soldText: '11.100',
+        garmentType: 'top-offshoulder',
+        garmentColor: '#F8FAFC',
+        accentColor: '#E2E8F0',
+        colorName: 'Trắng Kem Viền Lông',
+        colors: [
+          { name: 'Trắng Kem Viền Lông', hex: '#F8FAFC' },
+          { name: 'Đen Viền Lông Nâu', hex: '#1F2937' }
+        ],
+        stock: { S: 6, M: 5, L: 4, XL: 3 },
+        fabricTitle: 'Thun Gân Co Giãn Phối Lông Vũ Mềm Mịn',
+        fabricDetail: 'Thiết kế trễ vai khoe xương quai xanh quyến rũ với phần cổ viền lông mềm mượt và gấu áo vát xéo bất đối xứng giúp vòng eo trông thon gọn hơn.',
+        description: 'Áo trễ vai dáng vát xéo phối viền vải lông mềm mại phong cách thanh lịch và sang chảnh, lựa chọn hoàn hảo cho những buổi tiệc tối, Noel và dạo phố.'
+      },
+      // Phụ kiện phối kèm trong Mix & Match Studio
+      {
+        id: 'acc-beret',
+        sku: 'NP-AC01',
+        name: 'Mũ Nồi Beret Kaki Phong Cách Hàn',
+        storeCategory: 'hidden-acc',
+        studioCategory: 'accessories',
+        slot: 'accessory',
+        fitTag: 'PHỤ KIỆN',
+        price: 95000,
+        oldPrice: 135000,
+        rating: 4.9,
+        soldText: '4.210',
+        garmentType: 'beret',
+        garmentColor: '#DFD3BE',
+        accentColor: '#111827',
+        colorName: 'Be Kem',
+        colors: [
+          { name: 'Be Kem', hex: '#DFD3BE' },
+          { name: 'Đen', hex: '#18181B' }
+        ],
+        stock: { S: 20, M: 20, L: 20, XL: 20 },
+        fabricTitle: 'Kaki Dạ Mềm Giữ Form',
+        fabricDetail: 'Mũ nồi beret tạo điểm nhấn tiểu thư Hàn Quốc khi phối cùng áo khoác dạ hoặc áo trễ vai.',
+        description: 'Mũ nồi beret kaki dễ đội, tôn gương mặt nhỏ nhắn.'
+      },
+      {
+        id: 'acc-tote',
+        sku: 'NP-AC02',
+        name: 'Túi Xách Kẹp Nách Mini Da Mềm',
+        storeCategory: 'hidden-acc',
+        studioCategory: 'accessories',
+        slot: 'accessory',
+        fitTag: 'PHỤ KIỆN',
+        price: 159000,
+        oldPrice: 220000,
+        rating: 4.8,
+        soldText: '6.840',
+        garmentType: 'handbag',
+        garmentColor: '#18181B',
+        accentColor: '#F8FAFC',
+        colorName: 'Đen Thanh Lịch',
+        colors: [
+          { name: 'Đen Thanh Lịch', hex: '#18181B' },
+          { name: 'Trắng Kem', hex: '#F8FAFC' }
+        ],
+        stock: { S: 15, M: 15, L: 15, XL: 15 },
+        fabricTitle: 'Da PU Mềm Chống Xước',
+        fabricDetail: 'Túi kẹp nách dáng tối giản đựng vừa điện thoại, son và ví mini.',
+        description: 'Túi xách kẹp nách mini phối mọi set đồ thu đông.'
+      }
+    ];
+
+    // Hàm tạo hình minh họa SVG thời trang chân thực, sắc nét cho từng sản phẩm (theo màu đang chọn)
+    function getProductIllustrationSVG(product, colorHexOverride = null) {
+      const c = colorHexOverride || product.garmentColor;
+      const isDark = ['#18181B', '#1F2937', '#27272A', '#4A3525', '#4E3629', '#5C4033', '#4B3621', '#4B5563'].includes(c);
+      const stroke = isDark ? '#09090B' : '#334155';
+      const detailLine = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(15,23,42,0.18)';
+
+      switch (product.garmentType) {
+        case 'coat-caro':
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <defs>
+                <pattern id="caroPat-${product.id}" width="10" height="10" patternUnits="userSpaceOnUse">
+                  <rect width="10" height="10" fill="#E7DEC8"/>
+                  <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#4A3525" stroke-width="1.5"/>
+                  <rect x="3" y="3" width="4" height="4" fill="#8C6D53" opacity="0.5"/>
+                </pattern>
+              </defs>
+              <!-- Thân áo khoác dạ cổ cao -->
+              <path d="M76 54 L184 54 L222 186 L194 194 L184 126 L184 236 L76 236 L76 126 L66 194 L38 186 Z" fill="${c}" stroke="${stroke}" stroke-width="2.5" stroke-linejoin="round"/>
+              <!-- Cổ trụ cao -->
+              <rect x="104" y="32" width="52" height="24" rx="6" fill="${c}" stroke="${stroke}" stroke-width="2.5"/>
+              <!-- Đường nẹp cúc giữa -->
+              <line x1="130" y1="34" x2="130" y2="236" stroke="${detailLine}" stroke-width="2"/>
+              <!-- Hàng cúc bấm kim loại bạc -->
+              <circle cx="136" cy="42" r="3" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+              <circle cx="136" cy="51" r="3" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+              <circle cx="136" cy="84" r="3.5" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+              <circle cx="136" cy="124" r="3.5" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+              <circle cx="136" cy="164" r="3.5" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+              <circle cx="136" cy="204" r="3.5" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+              <!-- Hai túi chéo -->
+              <line x1="88" y1="168" x2="104" y2="202" stroke="${detailLine}" stroke-width="3" stroke-linecap="round"/>
+              <line x1="172" y1="168" x2="156" y2="202" stroke="${detailLine}" stroke-width="3" stroke-linecap="round"/>
+              <!-- Gập cổ tay kẻ caro -->
+              <polygon points="38,186 66,194 61,214 33,206" fill="url(#caroPat-${product.id})" stroke="${stroke}" stroke-width="2"/>
+              <polygon points="222,186 194,194 199,214 227,206" fill="url(#caroPat-${product.id})" stroke="${stroke}" stroke-width="2"/>
+            </svg>`;
+
+        case 'set-richclub':
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <!-- Áo Hoodie Croptop đen -->
+              <path d="M84 42 L176 42 L212 114 L190 120 L178 82 L178 124 L82 124 L82 82 L70 120 L48 114 Z" fill="${c}" stroke="#09090B" stroke-width="2.5"/>
+              <!-- Mũ hoodie & Dây rút trắng -->
+              <path d="M102 42 C102 22, 158 22, 158 42 Z" fill="#27272A" stroke="#09090B" stroke-width="2"/>
+              <line x1="130" y1="42" x2="130" y2="124" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+              <line x1="118" y1="46" x2="118" y2="86" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="142" y1="46" x2="142" y2="86" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Quần nỉ ống rộng cạp cao -->
+              <path d="M84 128 L176 128 L194 256 L134 256 L130 176 L126 256 L66 256 Z" fill="${c}" stroke="#09090B" stroke-width="2.5"/>
+              <!-- Chữ RICH CLUB in trắng đặc trưng -->
+              <text x="130" y="152" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="13" letter-spacing="1">RICH</text>
+              <text x="130" y="166" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="13" letter-spacing="1">CLUB</text>
+              <line x1="128" y1="130" x2="128" y2="254" stroke="#FFFFFF" stroke-width="2" opacity="0.85"/>
+            </svg>`;
+
+        case 'short-fur':
+          const furColor = c === '#F7F3EB' ? '#FFFFFF' : '#FAF5EB';
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <!-- Thân quần short cạp cao -->
+              <path d="M74 78 L186 78 L198 188 L134 188 L130 156 L126 188 L62 188 Z" fill="${c}" stroke="${stroke}" stroke-width="2.5" stroke-linejoin="round"/>
+              <!-- Đai thắt lưng bọc lông xù kèm khóa tròn -->
+              <rect x="72" y="76" width="116" height="18" rx="8" fill="${furColor}" stroke="#CBD5E1" stroke-width="2"/>
+              <circle cx="130" cy="85" r="9" fill="none" stroke="#94A3B8" stroke-width="3"/>
+              <!-- Viền lông xù ở gấu 2 ống quần -->
+              <rect x="58" y="182" width="78" height="16" rx="8" fill="${furColor}" stroke="#CBD5E1" stroke-width="2"/>
+              <rect x="124" y="182" width="78" height="16" rx="8" fill="${furColor}" stroke="#CBD5E1" stroke-width="2"/>
+            </svg>`;
+
+        case 'jacket-moofeel':
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <!-- Thân áo khoác da lộn dáng ngắn -->
+              <path d="M76 54 L184 54 L220 184 L194 190 L182 122 L182 222 L78 222 L78 122 L66 190 L40 184 Z" fill="${c}" stroke="${stroke}" stroke-width="2.5"/>
+              <!-- Cổ ve lật Hàn Quốc -->
+              <polygon points="104,54 130,54 122,94 94,80" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <polygon points="156,54 130,54 138,94 166,80" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <!-- 2 hàng khuy tối màu -->
+              <circle cx="114" cy="112" r="4" fill="#18181B"/>
+              <circle cx="146" cy="112" r="4" fill="#18181B"/>
+              <circle cx="114" cy="152" r="4" fill="#18181B"/>
+              <circle cx="146" cy="152" r="4" fill="#18181B"/>
+              <!-- Đai thắt eo da lộn -->
+              <rect x="76" y="184" width="108" height="12" rx="4" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <path d="M126 190 L114 234 M134 190 L146 234" stroke="${stroke}" stroke-width="6" stroke-linecap="round"/>
+            </svg>`;
+
+        case 'coat-raglan':
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <!-- Áo dạ cổ cao tay raglan dáng thụng -->
+              <path d="M84 52 L176 52 L224 188 L194 196 L184 128 L188 238 L72 238 L76 128 L66 196 L36 188 Z" fill="${c}" stroke="${stroke}" stroke-width="2.5"/>
+              <!-- Đường may tay Raglan chéo -->
+              <line x1="102" y1="54" x2="76" y2="128" stroke="${detailLine}" stroke-width="2"/>
+              <line x1="158" y1="54" x2="184" y2="128" stroke="${detailLine}" stroke-width="2"/>
+              <!-- Cổ cao đứng -->
+              <rect x="102" y="28" width="56" height="26" rx="6" fill="${c}" stroke="${stroke}" stroke-width="2.5"/>
+              <!-- 2 hàng cúc đôi -->
+              <circle cx="116" cy="88" r="4" fill="#4A3525"/>
+              <circle cx="144" cy="88" r="4" fill="#4A3525"/>
+              <circle cx="116" cy="132" r="4" fill="#4A3525"/>
+              <circle cx="144" cy="132" r="4" fill="#4A3525"/>
+              <circle cx="116" cy="176" r="4" fill="#4A3525"/>
+              <circle cx="144" cy="176" r="4" fill="#4A3525"/>
+            </svg>`;
+
+        case 'dress-vani':
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <defs>
+                <pattern id="lacePat" width="12" height="12" patternUnits="userSpaceOnUse">
+                  <circle cx="6" cy="6" r="4" fill="none" stroke="#D6CFC2" stroke-width="1.2"/>
+                  <circle cx="6" cy="6" r="1.2" fill="#D6CFC2"/>
+                </pattern>
+              </defs>
+              <!-- 2 dây mảnh -->
+              <line x1="104" y1="36" x2="104" y2="66" stroke="#D6CFC2" stroke-width="2.5"/>
+              <line x1="156" y1="36" x2="156" y2="66" stroke="#D6CFC2" stroke-width="2.5"/>
+              <!-- Tà váy ren hoa dáng dài xuyên thấu -->
+              <path d="M96 66 L164 66 L186 254 L74 254 Z" fill="url(#lacePat)" stroke="#D6CFC2" stroke-width="2"/>
+              <!-- Lớp lót lụa ngắn bên trong -->
+              <path d="M96 66 L164 66 L172 158 L88 158 Z" fill="${c}" stroke="#E5DEC9" stroke-width="1.5"/>
+            </svg>`;
+
+        case 'coat-belt':
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <!-- Áo dạ măng tô dáng ngắn -->
+              <path d="M78 52 L182 52 L218 184 L192 190 L182 124 L184 234 L76 234 L78 124 L68 190 L42 184 Z" fill="${c}" stroke="${stroke}" stroke-width="2.5"/>
+              <!-- Cổ đứng lệch cúc -->
+              <rect x="104" y="28" width="52" height="26" rx="6" fill="${c}" stroke="${stroke}" stroke-width="2.5"/>
+              <circle cx="118" cy="36" r="3.5" fill="#18181B"/>
+              <circle cx="118" cy="46" r="3.5" fill="#18181B"/>
+              <circle cx="112" cy="88" r="4" fill="#18181B"/>
+              <circle cx="112" cy="130" r="4" fill="#18181B"/>
+              <!-- Đai thắt nơ eo nổi bật -->
+              <rect x="76" y="164" width="108" height="13" rx="5" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <polygon points="130,170 108,158 112,182" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <polygon points="130,170 152,158 148,182" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <path d="M126 174 L114 238 M134 174 L148 238" stroke="${stroke}" stroke-width="7" stroke-linecap="round"/>
+            </svg>`;
+
+        case 'jacket-kaki':
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <!-- Áo khoác kaki croptop bo gấu -->
+              <path d="M78 58 L182 58 L218 176 L192 182 L182 118 L182 196 L78 196 L78 118 L68 182 L42 176 Z" fill="${c}" stroke="${stroke}" stroke-width="2.5" stroke-linejoin="round"/>
+              <!-- Cổ bẻ trẻ trung -->
+              <polygon points="104,58 130,58 118,82 94,72" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <polygon points="156,58 130,58 142,82 166,72" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <line x1="130" y1="60" x2="130" y2="196" stroke="${detailLine}" stroke-width="2"/>
+              <!-- Bo gấu áo croptop -->
+              <rect x="78" y="182" width="104" height="14" rx="4" fill="${c}" stroke="${stroke}" stroke-width="2"/>
+              <circle cx="136" cy="189" r="3" fill="#E2E8F0"/>
+            </svg>`;
+
+        case 'top-offshoulder':
+        default:
+          const trimFur = c === '#1F2937' ? '#5C4033' : '#EFECE6';
+          return `
+            <svg viewBox="0 0 260 280" class="w-full h-full drop-shadow-md">
+              <!-- Thân áo trễ vai ôm dáng vát xéo -->
+              <path d="M78 82 L182 82 L214 206 L192 210 L176 124 L172 214 L88 184 L84 124 L68 210 L46 206 Z" fill="${c}" stroke="${stroke}" stroke-width="2.5" stroke-linejoin="round"/>
+              <!-- Viền lông vũ mềm mại ngang vai -->
+              <rect x="64" y="64" width="132" height="26" rx="13" fill="${trimFur}" stroke="#CBD5E1" stroke-width="2"/>
+              <path d="M72 72 Q90 66 110 72 T150 72 T188 72" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2"/>
+            </svg>`;
+      }
+    }
+
+    // 2. DỮ LIỆU THỬ ĐỒ LÊN DÁNG (3 DÁNG NGƯỜI TRẺ VIỆT NAM)
+    const TRYON_PROFILES = {
+      slim: {
+        title: 'Dáng nhỏ nhắn (1m52 - 44kg)',
+        sizeBadge: 'Mặc Size S',
+        note: 'Phom áo gọn gàng vừa vai, chiều dài cân đối giúp tôn chiều cao và hack chân cực tốt.'
+      },
+      average: {
+        title: 'Dáng cân đối (1m62 - 50kg)',
+        sizeBadge: 'Mặc Size M',
+        note: 'Lên dáng chuẩn mẫu mặc, phần eo và vai rũ tự nhiên, phối cùng quần short hoặc chân váy siêu xinh.'
+      },
+      oversize: {
+        title: 'Dáng cao / Đầy đặn (1m70 - 64kg)',
+        sizeBadge: 'Mặc Size L',
+        note: 'Độ rộng thoải mái che khuyết điểm bắp tay và vòng 2 hiệu quả, chất vải đứng form sang xịn.'
+      }
+    };
+
+    // 3. TRẠNG THÁI ỨNG DỤNG
+    let currentStudioTab = 'tops';
+    let currentStoreCategory = 'all';
+    let selectedCardColors = {}; // Lưu màu đang chọn trên từng thẻ sản phẩm ngoài trang chủ
+
+    let activeOutfit = {
+      top: 'coat-caro',
+      bottom: 'short-fur',
+      accessory: 'acc-beret'
+    };
+
+    let currentPdpProductId = 'coat-caro';
+    let currentPdpColorIndex = 0;
+    let currentPdpSize = 'M';
+    let currentPdpQty = 1;
+    let currentFitPreference = 'oversize';
+    let recommendedSizeCache = 'M';
+    let isTryOnModeActive = false;
+
+    let cart = [
+      { id: 'coat-caro', name: 'Áo Khoác Dạ Cúc Bấm Cổ Cao Phối Tay Kẻ Caro Nữ', size: 'M', color: 'Nâu Socola', price: 208000, garmentType: 'coat-caro', colorHex: '#4A3525', qty: 1 },
+      { id: 'short-fur', name: 'Quần Short Phối Lông Xù Kèm Đai Lông', size: 'M', color: 'Nâu Phối Lông Kem', price: 29888, garmentType: 'short-fur', colorHex: '#5C4033', qty: 1 }
+    ];
+    let hasVoucherApplied = false;
+
+    function formatVND(amount) {
+      return Math.round(amount).toLocaleString('vi-VN') + '₫';
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      document.getElementById('toast-message').textContent = msg;
+      box.classList.remove('translate-y-24', 'opacity-0');
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => {
+        box.classList.add('translate-y-24', 'opacity-0');
+      }, 3200);
+    }
+
+    // 4. CHUYỂN ĐỔI GIỮA 2 TRANG CHÍNH
+    function switchView(view, productId = null, colorIdx = 0) {
+      const homeEl = document.getElementById('view-home');
+      const pdpEl = document.getElementById('view-pdp');
+
+      const deskHome = document.getElementById('nav-btn-home');
+      const deskPdp = document.getElementById('nav-btn-pdp');
+      const mobHome = document.getElementById('mob-nav-home');
+      const mobPdp = document.getElementById('mob-nav-pdp');
+
+      if (view === 'home') {
+        homeEl.classList.remove('hidden');
+        pdpEl.classList.add('hidden');
+        deskHome.className = 'px-5 py-2.5 rounded-xl text-xs font-bold transition-all bg-ink text-white shadow-sm';
+        deskPdp.className = 'px-5 py-2.5 rounded-xl text-xs font-bold transition-all text-subtext hover:text-ink';
+        mobHome.className = 'flex-1 py-2.5 rounded-xl text-xs font-bold bg-ink text-white text-center';
+        mobPdp.className = 'flex-1 py-2.5 rounded-xl text-xs font-bold text-subtext text-center';
+      } else {
+        if (productId) {
+          currentPdpProductId = productId;
+          currentPdpColorIndex = colorIdx;
+          currentPdpQty = 1;
+          document.getElementById('pdp-qty-val').textContent = '1';
+        }
+        renderProductDetail();
+        homeEl.classList.add('hidden');
+        pdpEl.classList.remove('hidden');
+        deskPdp.className = 'px-5 py-2.5 rounded-xl text-xs font-bold transition-all bg-ink text-white shadow-sm';
+        deskHome.className = 'px-5 py-2.5 rounded-xl text-xs font-bold transition-all text-subtext hover:text-ink';
+        mobPdp.className = 'flex-1 py-2.5 rounded-xl text-xs font-bold bg-ink text-white text-center';
+        mobHome.className = 'flex-1 py-2.5 rounded-xl text-xs font-bold text-subtext text-center';
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 5. GÓC LÊN ĐỒ THỬ (INTERACTIVE OUTFIT BUILDER + SVG MANNEQUIN)
+    function filterStudioTab(tab) {
+      currentStudioTab = tab;
+      document.querySelectorAll('.studio-tab').forEach(btn => {
+        btn.className = 'studio-tab py-2 rounded-xl text-xs font-bold text-subtext hover:text-ink transition-all';
+      });
+      document.getElementById(`tab-${tab}`).className = 'studio-tab py-2 rounded-xl text-xs font-bold bg-ink text-white shadow-xs transition-all';
+      renderStudioWardrobe();
+    }
+
+    function renderStudioWardrobe() {
+      const container = document.getElementById('studio-wardrobe-list');
+      const items = PRODUCTS.filter(p => p.studioCategory === currentStudioTab);
+
+      container.innerHTML = items.map(item => {
+        const isSelected = activeOutfit[item.slot] === item.id;
+        return `
+          <button onclick="toggleStudioItem('${item.id}')" class="w-full text-left p-2.5 rounded-2xl border transition-all flex items-center gap-3 group ${isSelected ? 'bg-blue-50/70 border-cobalt shadow-xs' : 'bg-canvas/70 border-borderLight hover:bg-white'}">
+            <div class="w-16 h-16 rounded-xl bg-white overflow-hidden shrink-0 border border-borderLight p-1.5 flex items-center justify-center">
+              ${getProductIllustrationSVG(item)}
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-1.5">
+                <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-white border border-borderLight text-ink">${item.fitTag}</span>
+                <span class="text-[11px] text-subtext truncate">${item.colorName}</span>
+              </div>
+              <div class="text-xs font-bold text-ink truncate mt-1 group-hover:text-cobalt transition-colors">${item.name}</div>
+              <div class="flex items-center gap-1.5 mt-0.5">
+                <span class="text-xs font-display font-extrabold text-coral">${formatVND(item.price)}</span>
+                <span class="text-[10px] text-subtext line-through">${formatVND(item.oldPrice)}</span>
+              </div>
+            </div>
+            <div class="w-6 h-6 rounded-full flex items-center justify-center text-xs font-extrabold shrink-0 ${isSelected ? 'bg-cobalt text-white' : 'bg-white border border-borderLight text-subtext'}">
+              ${isSelected ? '✓' : '+'}
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleStudioItem(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      if (activeOutfit[product.slot] === productId) {
+        activeOutfit[product.slot] = null;
+      } else {
+        activeOutfit[product.slot] = productId;
+        // Nếu chọn Set Rich Club thì tự động tháo quần dưới để hiển thị trọn bộ
+        if (product.id === 'set-richclub') {
+          activeOutfit.bottom = null;
+        }
+      }
+      renderStudioWardrobe();
+      renderAvatarGarments();
+      renderOutfitSummary();
+    }
+
+    // Vẽ trang phục mặc trực tiếp lên nhân vật SVG theo thời gian thực
+    function buildMannequinLayersSVG(topItem, bottomItem, accItem, overrideTopColor = null) {
+      let bottomSVG = `<rect x="128" y="210" width="64" height="55" rx="8" fill="#CBD5E1" />`;
+      let topSVG = `<rect x="126" y="106" width="68" height="105" rx="12" fill="#E2E8F0" />`;
+      let accSVG = '';
+
+      // 1. Render Quần / Váy / Đầm
+      if (bottomItem) {
+        const bc = bottomItem.garmentColor;
+        if (bottomItem.garmentType === 'short-fur') {
+          bottomSVG = `
+            <path d="M124 202 L196 202 L204 268 L164 268 L160 245 L156 268 L116 268 Z" fill="${bc}" stroke="#111827" stroke-width="2"/>
+            <!-- Đai lông xù -->
+            <rect x="123" y="200" width="74" height="10" rx="5" fill="#FAF5EB" stroke="#CBD5E1" stroke-width="1.5"/>
+            <circle cx="160" cy="205" r="5" fill="none" stroke="#94A3B8" stroke-width="2"/>
+            <!-- Viền gấu lông xù -->
+            <rect x="114" y="262" width="48" height="10" rx="5" fill="#FAF5EB" stroke="#CBD5E1" stroke-width="1.5"/>
+            <rect x="158" y="262" width="48" height="10" rx="5" fill="#FAF5EB" stroke="#CBD5E1" stroke-width="1.5"/>
+          `;
+        } else if (bottomItem.garmentType === 'dress-vani') {
+          bottomSVG = `
+            <!-- Đầm ren hoa Vani Dress -->
+            <path d="M126 116 L194 116 L216 376 L104 376 Z" fill="#FAF6EE" fill-opacity="0.88" stroke="#D6CFC2" stroke-width="2"/>
+            <path d="M126 116 L194 116 L202 252 L118 252 Z" fill="#FAF6EE" stroke="#E5DEC9" stroke-width="1.5"/>
+            <line x1="134" y1="96" x2="134" y2="116" stroke="#D6CFC2" stroke-width="2"/>
+            <line x1="186" y1="96" x2="186" y2="116" stroke="#D6CFC2" stroke-width="2"/>
+          `;
+        }
+      }
+
+      // 2. Render Áo khoác / Áo kiểu / Set Rich Club
+      if (topItem) {
+        const tc = overrideTopColor || topItem.garmentColor;
+        if (topItem.garmentType === 'set-richclub') {
+          // Mặc cả set Rich Club (Áo hoodie croptop + quần ống rộng)
+          bottomSVG = `
+            <path d="M122 182 L198 182 L212 382 L164 382 L160 258 L156 382 L108 382 Z" fill="${tc}" stroke="#09090B" stroke-width="2"/>
+            <text x="160" y="210" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="10">RICH</text>
+            <text x="160" y="221" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="10">CLUB</text>
+            <line x1="158" y1="185" x2="158" y2="380" stroke="#FFFFFF" stroke-width="1.8"/>
+          `;
+          topSVG = `
+            <path d="M112 102 L208 102 L232 195 L208 201 L198 148 L198 182 L122 182 L122 148 L112 201 L88 195 Z" fill="${tc}" stroke="#09090B" stroke-width="2"/>
+            <line x1="150" y1="104" x2="150" y2="146" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <line x1="170" y1="104" x2="170" y2="146" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+          `;
+        } else if (topItem.garmentType === 'coat-caro') {
+          topSVG = `
+            <path d="M112 104 L208 104 L232 204 L206 210 L198 150 L198 222 L122 222 L122 150 L114 210 L88 204 Z" fill="${tc}" stroke="#111827" stroke-width="2"/>
+            <rect x="142" y="88" width="36" height="18" rx="4" fill="${tc}" stroke="#111827" stroke-width="2"/>
+            <circle cx="164" cy="122" r="2.5" fill="#E2E8F0"/>
+            <circle cx="164" cy="154" r="2.5" fill="#E2E8F0"/>
+            <circle cx="164" cy="186" r="2.5" fill="#E2E8F0"/>
+            <!-- Tay kẻ caro -->
+            <polygon points="88,204 114,210 110,224 84,218" fill="#E7DEC8" stroke="#4A3525" stroke-width="1.5"/>
+            <polygon points="232,204 206,210 210,224 236,218" fill="#E7DEC8" stroke="#4A3525" stroke-width="1.5"/>
+          `;
+        } else if (topItem.garmentType === 'jacket-moofeel' || topItem.garmentType === 'coat-belt') {
+          topSVG = `
+            <path d="M112 104 L208 104 L232 204 L206 210 L198 150 L198 220 L122 220 L122 150 L114 210 L88 204 Z" fill="${tc}" stroke="#111827" stroke-width="2"/>
+            <rect x="120" y="178" width="80" height="9" rx="3" fill="${tc}" stroke="#111827" stroke-width="1.8"/>
+            <path d="M156 184 L146 226 M164 184 L174 226" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+          `;
+        } else if (topItem.garmentType === 'coat-raglan') {
+          topSVG = `
+            <path d="M110 102 L210 102 L236 206 L208 212 L198 150 L200 226 L120 226 L122 150 L112 212 L84 206 Z" fill="${tc}" stroke="#111827" stroke-width="2"/>
+            <rect x="142" y="88" width="36" height="16" rx="4" fill="${tc}" stroke="#111827" stroke-width="2"/>
+            <circle cx="150" cy="126" r="2.8" fill="#4A3525"/>
+            <circle cx="170" cy="126" r="2.8" fill="#4A3525"/>
+            <circle cx="150" cy="164" r="2.8" fill="#4A3525"/>
+            <circle cx="170" cy="164" r="2.8" fill="#4A3525"/>
+          `;
+        } else if (topItem.garmentType === 'jacket-kaki') {
+          topSVG = `
+            <path d="M112 104 L208 104 L230 198 L206 204 L198 148 L198 194 L122 194 L122 148 L114 204 L90 198 Z" fill="${tc}" stroke="#111827" stroke-width="2"/>
+            <rect x="122" y="184" width="76" height="10" rx="3" fill="${tc}" stroke="#111827" stroke-width="1.8"/>
+          `;
+        } else if (topItem.garmentType === 'top-offshoulder') {
+          const furC = tc === '#1F2937' ? '#5C4033' : '#EFECE6';
+          topSVG = `
+            <path d="M116 116 L204 116 L228 206 L208 210 L194 148 L192 212 L128 190 L126 148 L112 210 L92 206 Z" fill="${tc}" stroke="#111827" stroke-width="2"/>
+            <rect x="104" y="104" width="112" height="18" rx="9" fill="${furC}" stroke="#CBD5E1" stroke-width="1.8"/>
+          `;
+        }
+      }
+
+      // 3. Render Phụ kiện
+      if (accItem) {
+        if (accItem.garmentType === 'beret') {
+          accSVG = `
+            <ellipse cx="164" cy="36" rx="32" ry="12" transform="rotate(-10 164 36)" fill="${accItem.garmentColor}" stroke="#111827" stroke-width="2"/>
+          `;
+        } else if (accItem.garmentType === 'handbag') {
+          accSVG = `
+            <path d="M204 168 Q216 188 208 208" fill="none" stroke="#111827" stroke-width="3"/>
+            <rect x="196" y="204" width="28" height="20" rx="6" fill="${accItem.garmentColor}" stroke="#FFFFFF" stroke-width="1.5"/>
+          `;
+        }
+      }
+
+      return { bottomSVG, topSVG, accSVG };
+    }
+
+    function renderAvatarGarments() {
+      const topItem = PRODUCTS.find(p => p.id === activeOutfit.top);
+      const bottomItem = PRODUCTS.find(p => p.id === activeOutfit.bottom);
+      const accItem = PRODUCTS.find(p => p.id === activeOutfit.accessory);
+
+      const { bottomSVG, topSVG, accSVG } = buildMannequinLayersSVG(topItem, bottomItem, accItem);
+      document.getElementById('layer-bottom').innerHTML = bottomSVG;
+      document.getElementById('layer-top').innerHTML = topSVG;
+      document.getElementById('layer-accessory').innerHTML = accSVG;
+    }
+
+    function applyPresetAndScroll(preset) {
+      if (preset === 'winter-date') {
+        activeOutfit = { top: 'coat-caro', bottom: 'short-fur', accessory: 'acc-beret' };
+        setStageVibe('cafe');
+      } else if (preset === 'party') {
+        activeOutfit = { top: 'top-offshoulder', bottom: 'short-fur', accessory: 'acc-tote' };
+        setStageVibe('studio');
+      } else if (preset === 'street') {
+        activeOutfit = { top: 'set-richclub', bottom: null, accessory: 'acc-tote' };
+        setStageVibe('street');
+      } else {
+        activeOutfit = { top: 'jacket-kaki', bottom: 'short-fur', accessory: 'acc-beret' };
+        setStageVibe('cafe');
+      }
+      renderStudioWardrobe();
+      renderAvatarGarments();
+      renderOutfitSummary();
+      document.getElementById('outfit-studio').scrollIntoView({ behavior: 'smooth' });
+      showToast('Đã lên set đồ theo gu bạn chọn!');
+    }
+
+    function shuffleOutfit() {
+      const tops = PRODUCTS.filter(p => p.slot === 'top');
+      const bottoms = PRODUCTS.filter(p => p.slot === 'bottom');
+      const accs = PRODUCTS.filter(p => p.slot === 'accessory');
+
+      const randTop = tops[Math.floor(Math.random() * tops.length)];
+      activeOutfit = {
+        top: randTop.id,
+        bottom: randTop.id === 'set-richclub' ? null : bottoms[Math.floor(Math.random() * bottoms.length)].id,
+        accessory: accs[Math.floor(Math.random() * accs.length)].id
+      };
+      renderStudioWardrobe();
+      renderAvatarGarments();
+      renderOutfitSummary();
+      showToast('🎲 Đã phối ngẫu nhiên một set đồ Thu Đông mới!');
+    }
+
+    function resetDefaultOutfit() {
+      activeOutfit = { top: 'coat-caro', bottom: 'short-fur', accessory: 'acc-beret' };
+      renderStudioWardrobe();
+      renderAvatarGarments();
+      renderOutfitSummary();
+    }
+
+    function renderOutfitSummary() {
+      const listEl = document.getElementById('selected-outfit-list');
+      const selectedIds = Object.values(activeOutfit).filter(Boolean);
+      const selectedProducts = selectedIds.map(id => PRODUCTS.find(p => p.id === id));
+
+      document.getElementById('bundle-count-badge').textContent = `${selectedProducts.length} món`;
+
+      if (selectedProducts.length === 0) {
+        listEl.innerHTML = `<div class="text-xs text-subtext text-center py-8">Chưa chọn món nào.<br>Bấm chọn từ tủ đồ bên trái nhé!</div>`;
+      } else {
+        listEl.innerHTML = selectedProducts.map(p => `
+          <div class="flex items-center justify-between gap-2.5 p-2.5 rounded-2xl bg-canvas border border-borderLight">
+            <div class="w-11 h-11 rounded-xl bg-white border border-borderLight p-1 shrink-0 flex items-center justify-center">
+              ${getProductIllustrationSVG(p)}
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-bold text-ink truncate">${p.name}</div>
+              <div class="text-[11px] font-display font-extrabold text-coral">${formatVND(p.price)}</div>
+            </div>
+            <button onclick="switchView('pdp', '${p.id}')" class="px-2.5 py-1.5 rounded-xl bg-white hover:bg-ink hover:text-white border border-borderLight text-[11px] font-bold transition-colors shrink-0">
+              Thử ảo
+            </button>
+          </div>
+        `).join('');
+      }
+
+      const subtotal = selectedProducts.reduce((sum, item) => sum + item.price, 0);
+      const hasDiscount = selectedProducts.length >= 2;
+      const discount = hasDiscount ? Math.round(subtotal * 0.15) : 0;
+      const total = subtotal - discount;
+
+      const discountBanner = document.getElementById('discount-banner');
+      if (hasDiscount) {
+        discountBanner.className = 'p-3 rounded-2xl bg-acid/40 border border-lime-400 text-xs text-ink font-extrabold flex items-center gap-2';
+        discountBanner.innerHTML = `<span>🔥</span><span>Đã kích hoạt giảm 15% cho cả set!</span>`;
+      } else {
+        discountBanner.className = 'p-3 rounded-2xl bg-canvas border border-borderLight text-xs text-subtext font-semibold flex items-center gap-2';
+        discountBanner.innerHTML = `<span>💡</span><span>Chọn từ 2 món để giảm ngay 15%</span>`;
+      }
+
+      document.getElementById('outfit-subtotal').textContent = formatVND(subtotal);
+      document.getElementById('outfit-discount').textContent = `-${formatVND(discount)}`;
+      document.getElementById('outfit-total').textContent = formatVND(total);
+    }
+
+    function addEntireOutfitToCart() {
+      const selectedIds = Object.values(activeOutfit).filter(Boolean);
+      if (selectedIds.length === 0) {
+        showToast('Bạn hãy chọn ít nhất 1 món đồ lên người trước nhé!');
+        return;
+      }
+      const applyDiscount = selectedIds.length >= 2;
+      selectedIds.forEach(id => {
+        const p = PRODUCTS.find(item => item.id === id);
+        const finalPrice = applyDiscount ? Math.round(p.price * 0.85) : p.price;
+        addToCartData(p.id, p.name, 'M', p.colorName, finalPrice, p.garmentType, p.garmentColor, 1);
+      });
+      renderCart();
+      toggleCart(true);
+      showToast(`Đã thêm trọn bộ ${selectedIds.length} món vào giỏ hàng!`);
+    }
+
+    function inspectActiveTop() {
+      const targetId = activeOutfit.top || activeOutfit.bottom || 'coat-caro';
+      switchView('pdp', targetId);
+    }
+
+    // 6. LƯỚI 9 SẢN PHẨM MỚI VỀ + CHỌN MÀU TRỰC TIẾP TRÊN THẺ + BỘ LỌC DANH MỤC
+    function filterStoreCategory(category) {
+      currentStoreCategory = category;
+      document.querySelectorAll('.store-cat-btn').forEach(btn => {
+        if (btn.dataset.cat === category) {
+          btn.className = 'store-cat-btn px-4 py-2.5 rounded-2xl bg-ink text-white text-xs font-extrabold transition-all shadow-xs';
+        } else {
+          btn.className = 'store-cat-btn px-4 py-2.5 rounded-2xl bg-white hover:bg-gray-100 border border-borderLight text-ink text-xs font-bold transition-all';
+        }
+      });
+      renderTrendingGrid();
+    }
+
+    function selectCardColor(event, productId, colorIdx) {
+      event.stopPropagation();
+      selectedCardColors[productId] = colorIdx;
+      renderTrendingGrid();
+    }
+
+    function renderTrendingGrid() {
+      const grid = document.getElementById('trending-product-grid');
+      const mainNine = PRODUCTS.filter(p => p.storeCategory !== 'hidden-acc');
+      const filtered = currentStoreCategory === 'all'
+        ? mainNine
+        : mainNine.filter(p => p.storeCategory === currentStoreCategory);
+
+      grid.innerHTML = filtered.map(product => {
+        const activeColorIdx = selectedCardColors[product.id] || 0;
+        const activeColorObj = product.colors[activeColorIdx] || product.colors[0];
+        const discountPct = Math.round((1 - product.price / product.oldPrice) * 100);
+
+        return `
+          <div onclick="switchView('pdp', '${product.id}', ${activeColorIdx})" class="group cursor-pointer rounded-3xl bg-white border border-borderLight hover:border-cobalt overflow-hidden transition-all flex flex-col justify-between shadow-xs hover:shadow-xl">
+            <div class="relative aspect-[4/4] bg-gradient-to-b from-stone-50 via-white to-stone-100 overflow-hidden flex items-center justify-center p-6">
+              <div class="absolute top-3 left-3 z-10 flex gap-1.5">
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold bg-ink text-white">
+                  ${product.fitTag}
+                </span>
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold bg-coral text-white">
+                  -${discountPct}%
+                </span>
+              </div>
+
+              <div class="absolute top-3 right-3 z-10 bg-white/90 backdrop-blur-xs border border-borderLight px-2 py-1 rounded-lg text-[10px] font-bold text-ink">
+                ★ ${product.rating} • Đã bán ${product.soldText}
+              </div>
+
+              <div class="w-44 h-44 sm:w-48 sm:h-48 group-hover:scale-105 transition-transform duration-500">
+                ${getProductIllustrationSVG(product, activeColorObj.hex)}
+              </div>
+
+              <div class="absolute inset-x-3 bottom-3 py-2.5 px-3 rounded-2xl bg-cobalt text-white text-center text-xs font-extrabold opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all shadow-lg">
+                ✨ Mặc thử lên dáng & Xem chi tiết
+              </div>
+            </div>
+
+            <div class="p-4 space-y-2">
+              <!-- Chọn màu trực tiếp trên thẻ sản phẩm -->
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5">
+                  ${product.colors.map((c, idx) => `
+                    <button onclick="selectCardColor(event, '${product.id}', ${idx})" class="w-4 h-4 rounded-full border transition-transform ${idx === activeColorIdx ? 'border-cobalt ring-2 ring-cobalt/30 scale-110' : 'border-black/25 hover:scale-110'}" style="background-color: ${c.hex}" title="${c.name}"></button>
+                  `).join('')}
+                </div>
+                <span class="text-[11px] font-medium text-subtext truncate">${activeColorObj.name}</span>
+              </div>
+
+              <h3 class="font-bold text-sm text-ink group-hover:text-cobalt transition-colors line-clamp-2 min-h-[40px]">${product.name}</h3>
+
+              <div class="flex items-center justify-between pt-1 border-t border-borderLight">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-display text-base font-extrabold text-coral">${formatVND(product.price)}</span>
+                  <span class="text-xs text-subtext line-through">${formatVND(product.oldPrice)}</span>
+                </div>
+                <span class="text-[10px] font-extrabold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-md">Freeship</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 7. TRANG CHI TIẾT SẢN PHẨM & MẶC THỬ LÊN DÁNG
+    function renderProductDetail() {
+      const product = PRODUCTS.find(p => p.id === currentPdpProductId) || PRODUCTS[0];
+      const activeColor = product.colors[currentPdpColorIndex] || product.colors[0];
+      const discountPct = Math.round((1 - product.price / product.oldPrice) * 100);
+
+      document.getElementById('pdp-breadcrumb-name').textContent = product.name;
+      document.getElementById('pdp-sku-tag').textContent = `Mã: ${product.sku}`;
+      document.getElementById('pdp-fit-pill').textContent = product.fitTag;
+      document.getElementById('pdp-sold-pill').textContent = `★ ${product.rating} • Đã bán ${product.soldText}`;
+      document.getElementById('pdp-review-header').textContent = `Đánh giá từ khách đã mua (${product.rating}/5 ⭐)`;
+      document.getElementById('pdp-sold-badge').textContent = `Đã bán ${product.soldText}`;
+
+      document.getElementById('pdp-title').textContent = product.name;
+      document.getElementById('pdp-price').textContent = formatVND(product.price);
+      document.getElementById('pdp-old-price').textContent = formatVND(product.oldPrice);
+      document.getElementById('pdp-discount-badge').textContent = `-${discountPct}%`;
+      document.getElementById('pdp-description').textContent = product.description;
+
+      // Render SVG sản phẩm chính & khung zoom chất liệu
+      const svgMarkup = getProductIllustrationSVG(product, activeColor.hex);
+      document.getElementById('pdp-svg-stage').innerHTML = svgMarkup;
+      document.getElementById('pdp-fabric-macro-svg').innerHTML = svgMarkup;
+      document.getElementById('pdp-fabric-title').textContent = product.fabricTitle;
+      document.getElementById('pdp-fabric-detail-text').textContent = product.fabricDetail;
+
+      // Cập nhật nhân vật mặc thử ở chế độ Virtual Try-On
+      renderPdpTryOnMannequin(product, activeColor.hex);
+
+      document.getElementById('selected-color-name').textContent = activeColor.name;
+      document.getElementById('pdp-color-swatches').innerHTML = product.colors.map((c, idx) => `
+        <button onclick="selectPdpColor(${idx})" class="w-9 h-9 rounded-full p-0.5 border-2 transition-all ${idx === currentPdpColorIndex ? 'border-cobalt scale-110' : 'border-borderLight hover:border-ink'}" title="${c.name}">
+          <span class="block w-full h-full rounded-full border border-black/15" style="background-color: ${c.hex}"></span>
+        </button>
+      `).join('');
+
+      selectPdpSize(currentPdpSize);
+      calculateYouthSize();
+    }
+
+    function renderPdpTryOnMannequin(product, colorHex) {
+      const topItem = product.slot === 'top' ? product : PRODUCTS.find(p => p.id === 'top-offshoulder');
+      const bottomItem = product.slot === 'bottom' ? product : (product.id === 'set-richclub' ? null : PRODUCTS.find(p => p.id === 'short-fur'));
+      const overrideColor = product.slot === 'top' ? colorHex : null;
+
+      const { bottomSVG, topSVG } = buildMannequinLayersSVG(topItem, bottomItem, null, overrideColor);
+      const finalBottom = product.slot === 'bottom'
+        ? bottomSVG.replace(new RegExp(product.garmentColor, 'g'), colorHex)
+        : bottomSVG;
+
+      document.getElementById('pdp-tryon-avatar-box').innerHTML = `
+        <svg viewBox="0 0 320 430" class="w-full max-w-[235px] h-auto drop-shadow-lg">
+          <ellipse cx="160" cy="408" rx="68" ry="11" fill="rgba(17, 24, 39, 0.16)" />
+          <rect x="132" y="275" width="22" height="115" rx="10" fill="#F1C6A7" />
+          <rect x="166" y="275" width="22" height="115" rx="10" fill="#F1C6A7" />
+          <path d="M124 385 C124 377, 156 377, 156 387 L158 402 C158 406, 120 406, 120 400 Z" fill="#FFFFFF" stroke="#111827" stroke-width="2.5"/>
+          <path d="M164 387 C164 377, 196 377, 196 385 L200 400 C200 406, 162 406, 162 402 Z" fill="#FFFFFF" stroke="#111827" stroke-width="2.5"/>
+          <path d="M110 112 L84 205 C82 213, 94 217, 98 209 L122 135 Z" fill="#F1C6A7" />
+          <path d="M210 112 L236 205 C238 213, 226 217, 222 209 L198 135 Z" fill="#F1C6A7" />
+          <rect x="148" y="80" width="24" height="26" rx="8" fill="#E8B896" />
+          <circle cx="160" cy="58" r="27" fill="#F1C6A7" />
+          <path d="M132 56 C130 28, 190 28, 188 56 C185 43, 172 39, 160 42 C148 39, 136 44, 132 56 Z" fill="#1F2937" />
+          <circle cx="151" cy="58" r="2.2" fill="#111827" />
+          <circle cx="169" cy="58" r="2.2" fill="#111827" />
+          <path d="M155 68 Q160 72 165 68" stroke="#111827" stroke-width="2" fill="none" stroke-linecap="round"/>
+          ${finalBottom}
+          ${topSVG}
+        </svg>
+      `;
+    }
+
+    function selectPdpColor(index) {
+      currentPdpColorIndex = index;
+      renderProductDetail();
+    }
+
+    function selectPdpSize(size) {
+      currentPdpSize = size;
+      const product = PRODUCTS.find(p => p.id === currentPdpProductId) || PRODUCTS[0];
+      const stockCount = product.stock[size] || 4;
+
+      document.getElementById('selected-size-label').textContent = size;
+      const warningEl = document.getElementById('size-stock-warning');
+      if (stockCount <= 5) {
+        warningEl.textContent = `Chỉ còn ${stockCount} sản phẩm`;
+        warningEl.className = 'text-coral font-bold';
+      } else {
+        warningEl.textContent = `Còn sẵn ${stockCount} sản phẩm`;
+        warningEl.className = 'text-emerald-600 font-bold';
+      }
+
+      document.querySelectorAll('.pdp-size-btn').forEach(btn => {
+        if (btn.dataset.size === size) {
+          btn.className = 'pdp-size-btn py-3 rounded-2xl bg-ink text-white border border-ink text-sm font-extrabold transition-all';
+        } else {
+          btn.className = 'pdp-size-btn py-3 rounded-2xl bg-canvas border border-borderLight text-sm font-extrabold hover:border-ink transition-all';
+        }
+      });
+    }
+
+    function changePdpQty(delta) {
+      currentPdpQty = Math.max(1, currentPdpQty + delta);
+      document.getElementById('pdp-qty-val').textContent = currentPdpQty;
+    }
+
+    function setPdpAngle(idx) {
+      if (isTryOnModeActive) toggleVirtualTryOnMode();
+      const stage = document.getElementById('pdp-svg-stage');
+      document.querySelectorAll('.pdp-thumb-btn').forEach((btn, i) => {
+        btn.className = i === idx
+          ? 'pdp-thumb-btn py-2.5 px-3 rounded-xl bg-blue-50 border border-cobalt text-xs font-bold text-cobalt text-center transition-all'
+          : 'pdp-thumb-btn py-2.5 px-3 rounded-xl bg-canvas border border-borderLight text-xs font-semibold text-subtext hover:text-ink text-center transition-all';
+      });
+      if (idx === 0) stage.style.transform = 'scale(1)';
+      if (idx === 1) stage.style.transform = 'scale(1.1) translateY(2%)';
+      if (idx === 2) stage.style.transform = 'scale(1.32) translateY(-4%)';
+    }
+
+    function toggleFabricZoom() {
+      document.getElementById('fabric-zoom-overlay').classList.toggle('hidden');
+    }
+
+    function toggleVirtualTryOnMode() {
+      isTryOnModeActive = !isTryOnModeActive;
+      const galleryStage = document.getElementById('pdp-gallery-stage');
+      const tryonStage = document.getElementById('pdp-tryon-stage');
+      const btn = document.getElementById('btn-toggle-tryon');
+
+      if (isTryOnModeActive) {
+        galleryStage.classList.add('hidden');
+        tryonStage.classList.remove('hidden');
+        btn.className = 'px-4 py-2 rounded-full bg-acid text-ink font-extrabold text-xs shadow-lg flex items-center gap-2 transition-all';
+        btn.innerHTML = '<span>← Quay lại ảnh sản phẩm</span>';
+        triggerScanAnimation();
+      } else {
+        galleryStage.classList.remove('hidden');
+        tryonStage.classList.add('hidden');
+        btn.className = 'px-4 py-2 rounded-full bg-cobalt hover:bg-cobaltDark text-white font-extrabold text-xs shadow-lg flex items-center gap-2 transition-all';
+        btn.innerHTML = '<span>✨ Mặc thử lên dáng</span>';
+      }
+    }
+
+    function triggerScanAnimation() {
+      const scanBar = document.getElementById('tryon-scan-bar');
+      scanBar.classList.remove('hidden');
+      clearTimeout(window.scanTimer);
+      window.scanTimer = setTimeout(() => {
+        scanBar.classList.add('hidden');
+      }, 1600);
+    }
+
+    function selectTryOnBody(profileKey) {
+      const profile = TRYON_PROFILES[profileKey];
+      if (!profile) return;
+
+      document.getElementById('pdp-tryon-avatar-box').classList.remove('hidden');
+      document.getElementById('pdp-tryon-custom-photo').classList.add('hidden');
+
+      const avatarBox = document.getElementById('pdp-tryon-avatar-box');
+      if (profileKey === 'slim') avatarBox.style.transform = 'scale(0.93)';
+      if (profileKey === 'average') avatarBox.style.transform = 'scale(1)';
+      if (profileKey === 'oversize') avatarBox.style.transform = 'scale(1.06, 1.02)';
+
+      triggerScanAnimation();
+      document.getElementById('tryon-profile-title').textContent = profile.title;
+      document.getElementById('tryon-size-badge').textContent = profile.sizeBadge;
+      document.getElementById('tryon-styling-note').textContent = profile.note;
+
+      ['slim', 'average', 'oversize'].forEach(k => {
+        const btn = document.getElementById(`body-btn-${k}`);
+        btn.className = k === profileKey
+          ? 'tryon-body-btn w-full text-left p-3 rounded-2xl bg-blue-50/70 border-2 border-cobalt transition-all'
+          : 'tryon-body-btn w-full text-left p-3 rounded-2xl bg-white border border-borderLight hover:border-cobalt transition-all';
+      });
+    }
+
+    function handlePersonalTryOnUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        triggerScanAnimation();
+        document.getElementById('pdp-tryon-avatar-box').classList.add('hidden');
+        const imgEl = document.getElementById('pdp-tryon-custom-photo');
+        imgEl.src = e.target.result;
+        imgEl.classList.remove('hidden');
+        document.getElementById('tryon-profile-title').textContent = 'Ảnh cá nhân của bạn';
+        document.getElementById('tryon-styling-note').textContent = 'Đã ướm thử phom dáng lên ảnh của bạn! Tông màu này cực kỳ tôn da và hợp vibe Thu Đông.';
+        showToast('✨ Đã tải ảnh của bạn lên khung thử đồ!');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Smart Size Advisor
+    function setFitPreference(pref) {
+      currentFitPreference = pref;
+      ['regular', 'oversize'].forEach(p => {
+        const btn = document.getElementById(`pref-${p}`);
+        btn.className = p === pref
+          ? 'pref-btn py-2.5 px-3 rounded-xl bg-blue-50 border-2 border-cobalt text-xs font-extrabold text-cobalt transition-all'
+          : 'pref-btn py-2.5 px-3 rounded-xl bg-canvas border border-borderLight text-xs font-bold text-subtext hover:text-ink transition-all';
+      });
+      calculateYouthSize();
+    }
+
+    function calculateYouthSize() {
+      const height = parseInt(document.getElementById('input-height').value, 10);
+      const weight = parseInt(document.getElementById('input-weight').value, 10);
+
+      const hFormatted = (height / 100).toFixed(2).replace('.', 'm');
+      document.getElementById('height-val').textContent = `${height} cm`;
+      document.getElementById('weight-val').textContent = `${weight} kg`;
+
+      let score = weight + (height - 155) * 0.4;
+      if (currentFitPreference === 'oversize') score += 4;
+
+      let recSize = 'M';
+      let reason = '';
+
+      if (score < 51) {
+        recSize = 'S';
+        reason = `Với ${hFormatted} và ${weight}kg, Size S giúp bạn mặc gọn gàng, tôn chiều cao mà vẫn thoải mái khi khoác thêm áo mỏng bên trong.`;
+      } else if (score < 60) {
+        recSize = 'M';
+        reason = `Với ${hFormatted} và ${weight}kg, Size M lên vai cực chuẩn form Hàn Quốc, mặc đi học, đi chơi hay chụp ảnh Tết đều xinh.`;
+      } else if (score < 70) {
+        recSize = 'L';
+        reason = `Với ${hFormatted} và ${weight}kg, chọn Size L sẽ cho độ rộng thoải mái, che khuyết điểm tốt khi vận động.`;
+      } else {
+        recSize = 'XL';
+        reason = `Với ${hFormatted} và ${weight}kg, Size XL mang lại phom dáng rộng rãi chuẩn gu trẻ trung, mặc cực kỳ dễ chịu.`;
+      }
+
+      recommendedSizeCache = recSize;
+      document.getElementById('size-rec-headline').textContent = `Gợi ý chuẩn nhất cho bạn: Size ${recSize}`;
+      document.getElementById('size-rec-reason').textContent = reason;
+    }
+
+    function applyRecommendedSize() {
+      selectPdpSize(recommendedSizeCache);
+      showToast(`Đã chọn Size ${recommendedSizeCache} chuẩn form cho bạn!`);
+    }
+
+    // 8. GIỎ HÀNG + THANH TIẾN TRÌNH FREESHIP + VOUCHER
+    function addToCartData(id, name, size, color, price, garmentType, colorHex, qty = 1) {
+      const existing = cart.find(item => item.id === id && item.size === size && item.color === color);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({ id, name, size, color, price, garmentType, colorHex, qty });
+      }
+    }
+
+    function addCurrentPdpToCart(openDrawerImmediately) {
+      const product = PRODUCTS.find(p => p.id === currentPdpProductId) || PRODUCTS[0];
+      const activeColor = product.colors[currentPdpColorIndex] || product.colors[0];
+      addToCartData(product.id, product.name, currentPdpSize, activeColor.name, product.price, product.garmentType, activeColor.hex, currentPdpQty);
+      renderCart();
+      if (openDrawerImmediately) {
+        toggleCart(true);
+      } else {
+        showToast(`Đã thêm ${currentPdpQty} "${product.name}" (Size ${currentPdpSize}) vào giỏ!`);
+      }
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cart-items-container');
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cart-badge').textContent = totalQty;
+      document.getElementById('drawer-count-pill').textContent = totalQty;
+
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      // Cập nhật thanh tiến trình Freeship (mốc 499.000₫)
+      const freeShipThreshold = 499000;
+      const percent = Math.min(100, Math.round((subtotal / freeShipThreshold) * 100));
+      document.getElementById('freeship-bar').style.width = `${percent}%`;
+      document.getElementById('freeship-percent').textContent = `${percent}%`;
+
+      const isFreeShip = subtotal >= freeShipThreshold;
+      if (isFreeShip) {
+        document.getElementById('freeship-text').textContent = '🎉 Bạn đã được MIỄN PHÍ VẬN CHUYỂN!';
+        document.getElementById('cart-shipping-fee').textContent = 'Miễn phí';
+        document.getElementById('cart-shipping-fee').className = 'font-bold text-emerald-600';
+      } else {
+        const remaining = freeShipThreshold - subtotal;
+        document.getElementById('freeship-text').textContent = `Mua thêm ${formatVND(remaining)} để được Freeship!`;
+        document.getElementById('cart-shipping-fee').textContent = '25.000₫';
+        document.getElementById('cart-shipping-fee').className = 'font-semibold text-ink';
+      }
+
+      if (cart.length === 0) {
+        container.innerHTML = `<div class="text-center py-16 text-subtext text-sm">Giỏ hàng đang trống trơn.<br>Quay lại Cửa hàng chọn vài món nhé!</div>`;
+        document.getElementById('cart-subtotal-price').textContent = '0₫';
+        document.getElementById('cart-total-price').textContent = '0₫';
+        return;
+      }
+
+      container.innerHTML = cart.map((item, idx) => `
+        <div class="p-3.5 rounded-2xl bg-canvas border border-borderLight flex items-center justify-between gap-3">
+          <div class="w-14 h-16 rounded-xl bg-white p-1.5 shrink-0 border border-borderLight flex items-center justify-center">
+            ${getProductIllustrationSVG({ id: item.id, garmentType: item.garmentType, garmentColor: item.colorHex }, item.colorHex)}
+          </div>
+          <div class="min-w-0 flex-1">
+            <h4 class="text-xs font-extrabold text-ink truncate">${item.name}</h4>
+            <div class="text-[11px] text-subtext mt-0.5">Size ${item.size} • ${item.color}</div>
+            <div class="font-display text-xs text-coral font-extrabold mt-1">${formatVND(item.price)}</div>
+          </div>
+          <div class="flex items-center gap-2 bg-white border border-borderLight px-2.5 py-1 rounded-xl text-xs font-extrabold">
+            <button onclick="updateCartQty(${idx}, -1)" class="w-4 text-subtext hover:text-ink">−</button>
+            <span class="w-4 text-center text-ink">${item.qty}</span>
+            <button onclick="updateCartQty(${idx}, 1)" class="w-4 text-subtext hover:text-cobalt">+</button>
+          </div>
+        </div>
+      `).join('');
+
+      const shippingFee = isFreeShip ? 0 : 25000;
+      const voucherDiscount = hasVoucherApplied ? 30000 : 0;
+      const voucherRow = document.getElementById('cart-voucher-row');
+      if (hasVoucherApplied) {
+        voucherRow.classList.remove('hidden');
+      } else {
+        voucherRow.classList.add('hidden');
+      }
+
+      const finalTotal = Math.max(0, subtotal + shippingFee - voucherDiscount);
+      document.getElementById('cart-subtotal-price').textContent = formatVND(subtotal);
+      document.getElementById('cart-total-price').textContent = formatVND(finalTotal);
+    }
+
+    // 9. KHỞI CHẠY BAN ĐẦU
+    window.addEventListener('DOMContentLoaded', () => {
+      // Hiển thị minh họa Hero Lookbook (Áo khoác dạ tay caro + Quần short lông xù)
+      document.getElementById('hero-lookbook-showcase').innerHTML = `
+        <div class="grid grid-cols-2 gap-4 w-full max-w-md items-center">
+          <div class="bg-white/90 rounded-2xl p-3 shadow-sm border border-borderLight">
+            ${getProductIllustrationSVG(PRODUCTS[0])}
+          </div>
+          <div class="space-y-3">
+            <div class="bg-white/90 rounded-2xl p-2.5 shadow-sm border border-borderLight h-28">
+              ${getProductIllustrationSVG(PRODUCTS[2])}
+            </div>
+            <div class="bg-white/90 rounded-2xl p-2.5 shadow-sm border border-borderLight h-28">
+              ${getProductIllustrationSVG(PRODUCTS[8])}
+            </div>
+          </div>
+        </div>
+      `;
+
+      renderStudioWardrobe();
+      renderAvatarGarments();
+      renderOutfitSummary();
+      renderTrendingGrid();
+      renderCart();
+    });
+  </script>
+</body>
+</html>
