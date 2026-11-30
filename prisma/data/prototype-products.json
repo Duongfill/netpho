@@ -1,0 +1,367 @@
+[
+  {
+    "id": "coat-caro",
+    "sku": "NP-01",
+    "name": "Áo Khoác Dạ Cúc Bấm Cổ Cao Phối Tay Kẻ Caro Nữ",
+    "storeCategory": "outerwear",
+    "fitTag": "DẠ 2 LỚP",
+    "price": 208000,
+    "oldPrice": 300000,
+    "rating": 4.7,
+    "soldText": "5.360",
+    "garmentColor": "#4A3525",
+    "colors": [
+      {
+        "name": "Nâu Socola",
+        "hex": "#4A3525"
+      },
+      {
+        "name": "Đen Than",
+        "hex": "#27272A"
+      },
+      {
+        "name": "Trắng Kem",
+        "hex": "#F5F0E6"
+      }
+    ],
+    "stock": {
+      "S": 7,
+      "M": 5,
+      "L": 6,
+      "XL": 4
+    },
+    "fabricTitle": "Dạ Ép Mịn 2 Lớp Phối Cổ Tay Caro",
+    "fabricDetail": "Chất dạ ép dày dặn 2 lớp giữ ấm tốt cho mùa Thu Đông & Tết, điểm nhấn cổ trụ cao cúc bấm kim loại và gập cổ tay kẻ caro cực trẻ trung.",
+    "description": "Áo khoác dạ 2 lớp thu đông cổ cao sang trọng, hàng cúc bấm kim loại chắc chắn cùng phần cổ tay phối kẻ caro trẻ trung, dễ phối cùng quần short hoặc chân váy."
+  },
+  {
+    "id": "set-richclub",
+    "sku": "NP-02",
+    "name": "Set Nỉ Bông Thu Đông Rich Club",
+    "storeCategory": "set-shorts",
+    "fitTag": "SET 2 MÓN",
+    "price": 127037,
+    "oldPrice": 149000,
+    "rating": 4.5,
+    "soldText": "2.827",
+    "garmentColor": "#18181B",
+    "colors": [
+      {
+        "name": "Đen Tuyền In Trắng",
+        "hex": "#18181B"
+      }
+    ],
+    "stock": {
+      "S": 9,
+      "M": 8,
+      "L": 5,
+      "XL": 4
+    },
+    "fabricTitle": "Nỉ Bông Lót Ấm Mềm Mại Hàng L1",
+    "fabricDetail": "Set gồm áo hoodie zip dáng croptop dây rút trắng và quần nỉ ống rộng cạp cao in chữ RICH CLUB nổi bật phía sau lưng, hack dáng cực đỉnh.",
+    "description": "Trọn bộ set nỉ bông thu đông gồm áo khoác hoodie khóa kéo croptop và quần ống rộng cạp cao in chữ Rich Club cá tính, mặc đi học hay dạo phố đều chất."
+  },
+  {
+    "id": "short-fur",
+    "sku": "NP-03",
+    "name": "Quần Short Phối Lông Xù Kèm Đai Lông",
+    "storeCategory": "set-shorts",
+    "fitTag": "KÈM ĐAI LÔNG",
+    "price": 29888,
+    "oldPrice": 65000,
+    "rating": 4.5,
+    "soldText": "12.500",
+    "garmentColor": "#5C4033",
+    "colors": [
+      {
+        "name": "Nâu Phối Lông Kem",
+        "hex": "#5C4033"
+      },
+      {
+        "name": "Đen Phối Lông Trắng",
+        "hex": "#1F2937"
+      },
+      {
+        "name": "Trắng Kem Toàn Bộ",
+        "hex": "#F7F3EB"
+      }
+    ],
+    "stock": {
+      "S": 15,
+      "M": 12,
+      "L": 10,
+      "XL": 8
+    },
+    "fabricTitle": "Chất Nỉ Mềm Phối Viền Lông Xù Ấm Áp",
+    "fabricDetail": "Quần short cạp cao kèm sẵn thắt lưng bọc lông xù đồng bộ và viền gấu lông mềm mại, tạo hiệu ứng đôi chân thon dài chuẩn style Noel & Tết.",
+    "description": "Quần short chất nỉ mềm mại phối viền lông xù ở gấu quần kèm đai lưng bọc lông đồng bộ, cực kỳ dễ phối cùng các mẫu áo khoác dạ hoặc cardigan."
+  },
+  {
+    "id": "jacket-moofeel",
+    "sku": "NP-04",
+    "name": "Áo Khoác Da Lộn Moofeel Lót Lụa Dáng Ngắn",
+    "storeCategory": "outerwear",
+    "fitTag": "DA LỘN LÓT LỤA",
+    "price": 396900,
+    "oldPrice": 540000,
+    "rating": 4.8,
+    "soldText": "1.748",
+    "garmentColor": "#A89F81",
+    "colors": [
+      {
+        "name": "Nâu Rêu / Be Tây",
+        "hex": "#A89F81"
+      },
+      {
+        "name": "Đen Huyền Bí",
+        "hex": "#27272A"
+      }
+    ],
+    "stock": {
+      "S": 4,
+      "M": 5,
+      "L": 3,
+      "XL": 2
+    },
+    "fabricTitle": "Da Lộn Cao Cấp Lót Lụa Mềm Mịn",
+    "fabricDetail": "Bề mặt da lộn mịn màng chuẩn Hàn Quốc, bên trong lót lụa trơn cao cấp, thiết kế cổ bẻ 2 hàng khuy và dây thắt eo tôn vòng 2.",
+    "description": "Áo khoác da lộn Moofeel lót lụa cao cấp form ngắn thắt eo phong cách Hàn Quốc, cầu vai thanh lịch giúp tôn dáng cho cả các bạn nấm lùn 1m50."
+  },
+  {
+    "id": "coat-raglan",
+    "sku": "NP-05",
+    "name": "Áo Khoác Dạ Cổ Cao Dáng Thụng Tay Raglan 2 Lớp",
+    "storeCategory": "outerwear",
+    "fitTag": "DEAL MỞ BÁN",
+    "price": 469565,
+    "oldPrice": 699000,
+    "rating": 4.8,
+    "soldText": "24",
+    "garmentColor": "#DFD3BE",
+    "colors": [
+      {
+        "name": "Be Kem Hàn Quốc",
+        "hex": "#DFD3BE"
+      },
+      {
+        "name": "Đen Cổ Điển",
+        "hex": "#18181B"
+      },
+      {
+        "name": "Nâu Tây",
+        "hex": "#6F4E37"
+      },
+      {
+        "name": "Trắng Sữa",
+        "hex": "#FAFAFA"
+      },
+      {
+        "name": "Xanh Bơ Nhạt",
+        "hex": "#B7C9A8"
+      }
+    ],
+    "stock": {
+      "S": 6,
+      "M": 6,
+      "L": 5,
+      "XL": 3
+    },
+    "fabricTitle": "Dạ Dày Dặn 2 Lớp Tay Raglan Phóng Khoáng",
+    "fabricDetail": "Thiết kế cổ cao 2 hàng cúc cổ điển kết hợp tay áo raglan dáng thụng có đai cài cổ tay, bảng 5 màu thời thượng dễ mặc.",
+    "description": "Áo khoác dạ nữ cổ cao dáng thụng tay kiểu Raglan dày dặn 2 lớp phong cách Hàn Quốc, che khuyết điểm bắp tay tốt và giữ ấm vượt trội."
+  },
+  {
+    "id": "dress-vani",
+    "sku": "NP-06",
+    "name": "Đầm 2 Dây Dáng Dài Ren Hoa Vani Dress",
+    "storeCategory": "top-dress",
+    "fitTag": "ĐI TIỆC / BIỂN",
+    "price": 315000,
+    "oldPrice": 400000,
+    "rating": 4.6,
+    "soldText": "14.000",
+    "garmentColor": "#FAF6EE",
+    "colors": [
+      {
+        "name": "Trắng Kem Ren Hoa",
+        "hex": "#FAF6EE"
+      }
+    ],
+    "stock": {
+      "S": 8,
+      "M": 7,
+      "L": 4,
+      "XL": 3
+    },
+    "fabricTitle": "Ren Hoa Họa Tiết Tinh Xảo Kèm Lót Lụa",
+    "fabricDetail": "Thiết kế 2 dây mảnh nữ tính với phần thân trên có lớp lót ngắn ôm nhẹ, tà dưới ren hoa xuyên thấu thướt tha tạo hiệu ứng đôi chân dài miên man.",
+    "description": "Đầm 2 dây dáng dài phối ren hoa Vani Dress siêu xinh, nhẹ nhàng bay bổng phù hợp mặc đi tiệc, chụp ảnh kỷ yếu, hẹn hò hoặc đi biển."
+  },
+  {
+    "id": "coat-belt",
+    "sku": "NP-07",
+    "name": "Áo Khoác Dạ Cổ Đứng Kèm Đai Thắt Eo Hàn Quốc",
+    "storeCategory": "outerwear",
+    "fitTag": "KÈM ĐAI EO",
+    "price": 389000,
+    "oldPrice": 650000,
+    "rating": 4.7,
+    "soldText": "10.500",
+    "garmentColor": "#EFECE6",
+    "colors": [
+      {
+        "name": "Trắng Kem Sữa",
+        "hex": "#EFECE6"
+      },
+      {
+        "name": "Nâu Socola",
+        "hex": "#4B3621"
+      },
+      {
+        "name": "Xám Than Chì",
+        "hex": "#4B5563"
+      }
+    ],
+    "stock": {
+      "S": 5,
+      "M": 4,
+      "L": 4,
+      "XL": 2
+    },
+    "fabricTitle": "Dạ Lông Cừu Ép Mịn Kèm Đai Buộc Nơ",
+    "fabricDetail": "Phom măng tô dáng ngắn trẻ trung với cổ đứng 2 cúc lệch cá tính và đai thắt eo đồng màu giúp tạo tỷ lệ cơ thể cân đối.",
+    "description": "Áo khoác dạ cổ đứng kèm đai thắt eo phong cách Hàn Quốc thanh lịch, có thể thắt nơ gọn gàng hoặc thả suông khoác ngoài đều sang trọng."
+  },
+  {
+    "id": "jacket-kaki",
+    "sku": "NP-08",
+    "name": "Áo Khoác Kaki Nữ Cổ Bẻ Form Croptop 2 Lớp",
+    "storeCategory": "outerwear",
+    "fitTag": "BÁN CHẠY #4",
+    "price": 118000,
+    "oldPrice": 199000,
+    "rating": 4.7,
+    "soldText": "55.100",
+    "garmentColor": "#4E3629",
+    "colors": [
+      {
+        "name": "Nâu Đậm Vintage",
+        "hex": "#4E3629"
+      },
+      {
+        "name": "Kem Bơ",
+        "hex": "#EADBC8"
+      },
+      {
+        "name": "Trắng Ngà",
+        "hex": "#F5F5F4"
+      },
+      {
+        "name": "Đen Tuyền",
+        "hex": "#18181B"
+      }
+    ],
+    "stock": {
+      "S": 14,
+      "M": 11,
+      "L": 9,
+      "XL": 7
+    },
+    "fabricTitle": "Kaki Mềm 2 Lớp Bo Gấu Nhẹ Tôn Dáng",
+    "fabricDetail": "Chất kaki dày dặn 2 lớp đứng form, thiết kế cổ bẻ trẻ trung với chiều dài croptop vừa vặn tôn vòng eo khi phối cùng chân váy xếp ly hoặc quần ống rộng.",
+    "description": "Áo khoác kaki nữ cổ bẻ form croptop 2 lớp dày dặn trẻ trung, tôn dáng hack chiều cao cực đỉnh với 4 gam màu basic dễ phối mọi trang phục."
+  },
+  {
+    "id": "top-offshoulder",
+    "sku": "NP-09",
+    "name": "Áo Trễ Vai Dáng Vát Xéo Phối Viền Lông Mềm Mại",
+    "storeCategory": "top-dress",
+    "fitTag": "SANG CHẢNH",
+    "price": 325208,
+    "oldPrice": 350888,
+    "rating": 4.8,
+    "soldText": "11.100",
+    "garmentColor": "#F8FAFC",
+    "colors": [
+      {
+        "name": "Trắng Kem Viền Lông",
+        "hex": "#F8FAFC"
+      },
+      {
+        "name": "Đen Viền Lông Nâu",
+        "hex": "#1F2937"
+      }
+    ],
+    "stock": {
+      "S": 6,
+      "M": 5,
+      "L": 4,
+      "XL": 3
+    },
+    "fabricTitle": "Thun Gân Co Giãn Phối Lông Vũ Mềm Mịn",
+    "fabricDetail": "Thiết kế trễ vai khoe xương quai xanh quyến rũ với phần cổ viền lông mềm mượt và gấu áo vát xéo bất đối xứng giúp vòng eo trông thon gọn hơn.",
+    "description": "Áo trễ vai dáng vát xéo phối viền vải lông mềm mại phong cách thanh lịch và sang chảnh, lựa chọn hoàn hảo cho những buổi tiệc tối, Noel và dạo phố."
+  },
+  {
+    "id": "acc-beret",
+    "sku": "NP-AC01",
+    "name": "Mũ Nồi Beret Kaki Phong Cách Hàn",
+    "storeCategory": "hidden-acc",
+    "fitTag": "PHỤ KIỆN",
+    "price": 95000,
+    "oldPrice": 135000,
+    "rating": 4.9,
+    "soldText": "4.210",
+    "garmentColor": "#DFD3BE",
+    "colors": [
+      {
+        "name": "Be Kem",
+        "hex": "#DFD3BE"
+      },
+      {
+        "name": "Đen",
+        "hex": "#18181B"
+      }
+    ],
+    "stock": {
+      "S": 20,
+      "M": 20,
+      "L": 20,
+      "XL": 20
+    },
+    "fabricTitle": "Kaki Dạ Mềm Giữ Form",
+    "fabricDetail": "Mũ nồi beret tạo điểm nhấn tiểu thư Hàn Quốc khi phối cùng áo khoác dạ hoặc áo trễ vai.",
+    "description": "Mũ nồi beret kaki dễ đội, tôn gương mặt nhỏ nhắn."
+  },
+  {
+    "id": "acc-tote",
+    "sku": "NP-AC02",
+    "name": "Túi Xách Kẹp Nách Mini Da Mềm",
+    "storeCategory": "hidden-acc",
+    "fitTag": "PHỤ KIỆN",
+    "price": 159000,
+    "oldPrice": 220000,
+    "rating": 4.8,
+    "soldText": "6.840",
+    "garmentColor": "#18181B",
+    "colors": [
+      {
+        "name": "Đen Thanh Lịch",
+        "hex": "#18181B"
+      },
+      {
+        "name": "Trắng Kem",
+        "hex": "#F8FAFC"
+      }
+    ],
+    "stock": {
+      "S": 15,
+      "M": 15,
+      "L": 15,
+      "XL": 15
+    },
+    "fabricTitle": "Da PU Mềm Chống Xước",
+    "fabricDetail": "Túi kẹp nách dáng tối giản đựng vừa điện thoại, son và ví mini.",
+    "description": "Túi xách kẹp nách mini phối mọi set đồ thu đông."
+  }
+]

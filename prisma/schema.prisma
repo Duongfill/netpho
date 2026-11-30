@@ -1,0 +1,187 @@
+// Schema cơ sở dữ liệu của Nét Phố (SQLite cho MVP, có thể chuyển sang PostgreSQL sau).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum Role {
+  CUSTOMER
+  ADMIN
+}
+
+enum Gender {
+  NAM
+  NU
+  UNISEX
+}
+
+enum CouponType {
+  PERCENT
+  FIXED
+}
+
+enum PaymentMethod {
+  COD
+  BANK_TRANSFER
+}
+
+enum PaymentStatus {
+  UNPAID
+  PAID
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  SHIPPING
+  COMPLETED
+  CANCELLED
+}
+
+model User {
+  id           String         @id @default(cuid())
+  email        String         @unique
+  name         String
+  phone        String?
+  passwordHash String
+  role         Role           @default(CUSTOMER)
+  createdAt    DateTime       @default(now())
+  orders       Order[]
+  reviews      Review[]
+  wishlist     WishlistItem[]
+}
+
+model Category {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  name     String
+  position Int       @default(0)
+  products Product[]
+}
+
+model Product {
+  id           String           @id @default(cuid())
+  slug         String           @unique
+  sku          String           @unique
+  name         String
+  description  String
+  material     String?
+  badge        String?
+  gender       Gender           @default(UNISEX)
+  price        Int
+  comparePrice Int?
+  imageUrl     String?
+  // Màu chính dùng để vẽ ảnh minh họa khi chưa có ảnh thật.
+  accentHex    String           @default("#111827")
+  soldCount    Int              @default(0)
+  active       Boolean          @default(true)
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+  categoryId   String
+  category     Category         @relation(fields: [categoryId], references: [id])
+  variants     ProductVariant[]
+  reviews      Review[]
+  wishlist     WishlistItem[]
+  orderItems   OrderItem[]
+
+  @@index([categoryId])
+  @@index([active, createdAt])
+}
+
+model ProductVariant {
+  id         String      @id @default(cuid())
+  productId  String
+  product    Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
+  size       String
+  colorName  String
+  colorHex   String
+  stock      Int         @default(0)
+  orderItems OrderItem[]
+
+  @@unique([productId, size, colorName])
+}
+
+model Review {
+  id        String   @id @default(cuid())
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  rating    Int
+  comment   String
+  createdAt DateTime @default(now())
+
+  @@unique([productId, userId])
+}
+
+model WishlistItem {
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@id([userId, productId])
+}
+
+model Coupon {
+  id          String     @id @default(cuid())
+  code        String     @unique
+  description String
+  type        CouponType
+  value       Int
+  minOrder    Int        @default(0)
+  maxDiscount Int?
+  usageLimit  Int?
+  usedCount   Int        @default(0)
+  active      Boolean    @default(true)
+  expiresAt   DateTime?
+  createdAt   DateTime   @default(now())
+}
+
+model Order {
+  id            String        @id @default(cuid())
+  code          String        @unique
+  userId        String?
+  user          User?         @relation(fields: [userId], references: [id])
+  customerName  String
+  phone         String
+  email         String?
+  shippingZone  String
+  address       String
+  note          String?
+  subtotal      Int
+  shippingFee   Int
+  discount      Int           @default(0)
+  total         Int
+  couponCode    String?
+  paymentMethod PaymentMethod
+  paymentStatus PaymentStatus @default(UNPAID)
+  status        OrderStatus   @default(PENDING)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  items         OrderItem[]
+
+  @@index([userId])
+  @@index([status, createdAt])
+}
+
+model OrderItem {
+  id        String          @id @default(cuid())
+  orderId   String
+  order     Order           @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product         @relation(fields: [productId], references: [id])
+  variantId String?
+  variant   ProductVariant? @relation(fields: [variantId], references: [id], onDelete: SetNull)
+  name      String
+  size      String
+  colorName String
+  unitPrice Int
+  quantity  Int
+}
